@@ -51,3 +51,4 @@
 - Gedateerde updates bij het passende onderwerp geplaatst. Bovenaan alleen een korte inhouds-/updatelijst; bewijsdetails dichtgeklapt bij de bronnen.
 - Alle vier actuele PDF’s blijven gekoppeld; inhoudelijke correcties en broncontrolebeperkingen behouden. Broncontroledatum blijft 12-12-2026.
 - README en actuele publicatienotitie neutraal geformuleerd. Geen nieuwe broncontrole of contact uitgevoerd.
+- Zichtbare tijdzonevermelding verwijderd; versie en datums blijven staan. Tijdzone blijft alleen interne dateringsconventie.
