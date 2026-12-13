@@ -10,3 +10,15 @@ Opdracht tot openbaar publiceren gegeven door Freddy in dit gesprek op 13 decemb
 - Lokale startinstructies worden via `.gitignore` buiten het repository gehouden; onderzoek, documenten, herkomst en geschiedenis worden opgenomen.
 
 Publicatiestatus en bereikbaarheid worden na het instellen gecontroleerd. De uitkomst wordt hier aangevuld.
+
+## Uitkomst publicatiecontrole — 13 december 2026
+
+- Repository openbaar aangemaakt; `main` geüpload.
+- GitHub Pages actief met HTTPS.
+- Centrale webpagina gaf HTTP 200 en toonde versie 1.4.
+- Alle negen vanuit het centrale overzicht gekoppelde lokale bestandspaden gaven HTTP 200, waaronder de vier actuele PDF’s met inhoudstype application/pdf.
+- Desktop (1440 px) en gsm (390 px) gecontroleerd in Chrome: geen horizontale pagina-overloop; uitklappen werkt. Screenshots lokaal bekeken.
+- Oorspronkelijke bronhashes ook in de Git-commit gecontroleerd; identiek.
+- Externe bronwebsites zijn bij deze publicatie niet opnieuw inhoudelijk geverifieerd; bekende beperkingen blijven in het dossier staan.
+
+De volledige publicatiecontrole en schermafbeeldingen staan lokaal in `onderzoek/publicatiecontrole/` en zijn uitgesloten van Git.

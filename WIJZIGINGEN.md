@@ -43,3 +43,4 @@
 - Publicatie-inrichting, README, publicatienotitie en .nojekyll toegevoegd. Relatieve documentkoppelingen behouden; lokale werkinstructies uitgesloten van Git.
 - Laatste inhoudelijke broncontroles blijven 12-12-2026; publicatiedatum daarvan onderscheiden.
 - Geen contacten gelegd of berichten verzonden. Publicatiecontrole volgt na activering.
+- Publicatie afgerond: openbaar repository en GitHub Pages actief; hoofdadres en negen lokale bestandspaden geven HTTP 200. Vier actuele PDF’s als PDF aangeboden. Chrome-desktop/gsm en uitklappen gecontroleerd; oorspronkelijke bronhashes ook in Git identiek. Zie PUBLICATIE.md.
