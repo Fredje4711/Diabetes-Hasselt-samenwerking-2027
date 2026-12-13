@@ -1,0 +1,354 @@
+{
+  "version": "1.3",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Lokale aangepaste beleidsbundel",
+      "url": "Bundel_AMJP1_2026-2031.pdf",
+      "pages": "136–137, 171–174, 192, 224, 291 (PDF-teller)",
+      "period": "2026–2031; aanpassing 1",
+      "publication": "Publicatiedatum niet zelfstandig vastgesteld; besluitdatum 23-06-2026 uit startdocument nog online te verifiëren.",
+      "status": "Lokale inhoud gecontroleerd; online geldigheid en recentste versie niet vastgesteld",
+      "finding": "AC000106: €212.369 exploitatie-uitgaven per jaar; BV0985: €180.110 in 2027. Verschillende indelingen; geen projecttoekenning.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S02",
+      "title": "ELZ Herkenrode: organisatie en contact",
+      "url": "https://www.eerstelijnszone.be/over-elz-herkenrode-0",
+      "pages": "Webpagina: Organisatie / Beleidsplan / Actieplan",
+      "period": "Huidige webinhoud; beleidsperioden apart vermeld",
+      "publication": "Geen publicatiedatum op de geraadpleegde pagina vastgesteld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Inez Beys is vermeld als senior stafmedewerker. Kandidatuur voor de algemene vergadering is mogelijk; bestuur beslist. Geen deelname voor ons bevestigd.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S03",
+      "title": "Beleidsplan ELZ Herkenrode 2027–2032",
+      "url": "https://www.eerstelijnszone.be/sites/default/files/beleidsplan_elz_herkenrode_2027-2032.pdf",
+      "pages": "PDF 3, 22–23; inhoud gelezen via tekstweergave, online afbeelding niet beschikbaar",
+      "period": "2027–2032",
+      "publication": "Doelstellingenkader goedgekeurd op 24-03-2026 volgens PDF p.22; publicatiedatum niet vastgesteld.",
+      "status": "Relevante passages gelezen",
+      "finding": "PDF p.23: Verwijswijzer (OD1.1), bekendmakingsactie (OD1.3), communicatie over preventie-initiatieven (OD1.4). PDF p.3 neemt Kortessem mee sinds fusie met Hasselt.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S04",
+      "title": "Omgevingsanalyse ELZ Herkenrode 2026",
+      "url": "https://www.eerstelijnszone.be/sites/default/files/omgevingsanalyse_elz_herkenrode_2026.pdf",
+      "pages": "PDF 6, kwalitatieve analyse, punten 34–44",
+      "period": "Analyse 2026; onderliggende gegevens en bevragingen hebben eigen datums",
+      "publication": "Publicatiedatum niet vastgesteld.",
+      "status": "Relevante passages gelezen",
+      "finding": "Signalen over financiële, digitale, taal- en mobiliteitsdrempels en versnipperde doorverwijzing. Dit zijn bevindingen uit bevragingen, geen diabetesprevalentie voor Hasselt.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S05",
+      "title": "OLE Hasselt",
+      "url": "https://www.eerstelijnszone.be/ole-hasselt",
+      "pages": "Volgende editie / Voorgaande edities",
+      "period": "Terugblik 2025–2026 en voorbereiding voorjaar 2027",
+      "publication": "Publicatiedatum niet vermeld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Planning voorjaar 2027 in voorbereiding, geen datum. Terugblik 28-05-2026 bij LDC Hogevijf en 22-10-2026 rond mantelzorg; geen deelname van onze groep aangetoond.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S06",
+      "title": "Verwijswijzer Herkenrode",
+      "url": "https://www.eerstelijnszone.be/verwijswijzer-herkenrode",
+      "pages": "Webpagina: overzicht per levensdomein / ondersteunende tools",
+      "period": "Huidige webinhoud",
+      "publication": "Publicatiedatum niet vermeld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Bestaand instrument voor professionals om passende hulp te vinden. Opname van onze toekomstige werking is een vraag, geen feit.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S07",
+      "title": "Warm doorverwijzen – ELZ Herkenrode",
+      "url": "https://www.eerstelijnszone.be/warm-doorverwijzen",
+      "pages": "Visie",
+      "period": "Huidige webinhoud",
+      "publication": "Publicatiedatum niet vermeld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Bestaand kader voor afgestemd doorverwijzen door professionals. Toepassing en taakgrenzen voor onze vrijwilligers moeten nog worden besproken.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S08",
+      "title": "Gezondheidsmakers: contact",
+      "url": "https://gezondheidsmakers.be/contact",
+      "pages": "Antennelocaties en algemeen telefoonnummer",
+      "period": "Huidige webinhoud",
+      "publication": "Publicatiedatum niet vermeld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Limburg: Universiteitslaan 3, Hasselt; algemeen 03 605 15 82. Geen toegewezen medewerker voor ons dossier vastgesteld; oud algemeen e-mailadres niet herbevestigd op deze pagina.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S09",
+      "title": "Hasselt Helpt: Team Vrijwilligersbeleid",
+      "url": "https://www.hasselthelpt.be/nl-be/hasselt/pagina/over-ons",
+      "pages": "Team Vrijwilligersbeleid / Contacteer ons",
+      "period": "Huidige webinhoud",
+      "publication": "Publicatiedatum niet vermeld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Matching, advies, ondersteuning en gratis platform. Vrijwilligersmatcher: vrijwilligers@hasselt.be, 011 23 90 00. Geen verzekering of subsidie voor onze werking toegezegd.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S10",
+      "title": "Bewegen Op Verwijzing stopt – projecthouder Gezond Leven",
+      "url": "https://www.gezondleven.be/projecten/bewegen-op-verwijzing/bewegen-op-verwijzing-stopt-op-31-december-2026",
+      "pages": "Bericht over stopzetting",
+      "period": "Stop op 31-12-2026; gevolg vanaf 2027",
+      "publication": "Publicatiedatum op deze pagina niet vastgesteld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Projecthouder meldt definitieve stop eind 2026; Leefstijl op Verwijzing start niet. Oud voorstel om hierop in 2027 aan te sluiten is achterhaald.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S11",
+      "title": "Diabetes Liga: HALT2Diabetes",
+      "url": "https://www.diabetes.be/nl/diabetesvoorkomen/halt2diabetes-preventie-van-diabetes-type-2-vlaanderen/wat-halt2diabetes",
+      "pages": "Actieve regio’s / projectcoördinatie",
+      "period": "Huidige webinhoud; geen waarborg voor 2027",
+      "publication": "Publicatiedatum niet vermeld.",
+      "status": "Webinhoud en volledige regiolijst gelezen",
+      "finding": "Herkenrode staat niet in de getoonde actieve regiolijst; Zuid-Oost Limburg wel. Afwezigheid is geen bewijs dat er lokaal geen voorbereiding loopt. Coördinatie Diabetes Liga, preventie@diabetes.be.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S12",
+      "title": "Hasselt Zorgstad: registratie",
+      "url": "https://www.hasseltzorgstad.be/registratie-ambassadeur/",
+      "pages": "Geïndexeerde registratie-inhoud",
+      "period": "Datering en actieve opvolging onbekend",
+      "publication": "Publicatiedatum niet vastgesteld.",
+      "status": "Alleen zoekindex gelezen; rechtstreeks openen mislukt",
+      "finding": "Index beschrijft registratie en netwerk; persoonlijke profielen worden publiek. Geen actuele coördinator of actieve behandeling bevestigd. Niets geregistreerd.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S13",
+      "title": "Agenda 15 december 2026 – secundair signaal",
+      "url": "https://burenbabbel.be/t/gemeenteraad-hasselt-dinsdag-15-december-2026/937",
+      "pages": "Aanpassing meerjarenplan 2 / subsidies 2027",
+      "period": "Aangekondigde zitting 15-12-2026, ligt na controledatum",
+      "publication": "8-12-2026 volgens webpagina.",
+      "status": "Secundaire pagina gelezen; officiële agenda niet bereikbaar",
+      "finding": "Signaal van mogelijke nieuwe planversie. Geen besluit, goedkeuring of nieuwe bedragen vastgesteld. Eerst officieel verifiëren bij hervatting.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels"
+    },
+    {
+      "id": "S14",
+      "title": "ZOPP Limburg — ondersteuning bij opstart en activiteiten",
+      "url": "https://www.zopp-limburg.be/aanbod-limburg/ondersteuning",
+      "pages": "Opstart / Vormingen / Gratis vergaderlocatie",
+      "period": "Geraadpleegd aanbod; beschikbaarheid voor onze groep nog te bespreken",
+      "publication": "Geen publicatiedatum vastgesteld.",
+      "status": "Volledige aanbodtekst gelezen",
+      "finding": "Opstartbegeleiding, kosteloze vormingen en gratis ruimten (35 en 8 personen) voor Limburgse patiëntenverenigingen/zelfhulpgroepen. Geen reservatie of begeleiding voor ons bevestigd.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels",
+      "research_round": 2
+    },
+    {
+      "id": "S15",
+      "title": "ZOPP Limburg — patiëntenvertegenwoordiging in de eerste lijn",
+      "url": "https://www.zopp-limburg.be/aanbod-limburg/eerste-lijn",
+      "pages": "Ondersteuning / contactpersoon",
+      "period": "Geraadpleegd aanbod",
+      "publication": "Geen publicatiedatum vastgesteld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Coaching en voorbereiding van patiëntenvertegenwoordigers. Ine Poelmans en ine.poelmans@zopp-limburg.be vermeld; geen mandaat voor onze werking bevestigd.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels",
+      "research_round": 2
+    },
+    {
+      "id": "S16",
+      "title": "ZOPP — Zelfhulpvriendelijk Ziekenhuis",
+      "url": "https://www.zopp.be/aanbod-limburg/zelfhulpvriendelijk-ziekenhuis",
+      "pages": "Ziekenhuizen / rol van ZOPP / Interesse",
+      "period": "Geraadpleegde webinhoud; geen afzonderlijk gedateerd Jessa-akkoord gelezen",
+      "publication": "Geen publicatiedatum vastgesteld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Jessa staat in de lijst. ZOPP begeleidt samenwerking van verenigingen en ziekenhuizen; contact Lien Smets, lien.smets@zopp-limburg.be. Onze toekomstige deelname is niet bevestigd.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels",
+      "research_round": 2
+    },
+    {
+      "id": "S17",
+      "title": "Stad Hasselt — wijkkrant Kuringen, herfst 2026",
+      "url": "https://embed-rech-01.dialog.cm/stadhasselt/docs/wijkkrant_kuringen_-_editie_herfst_2026",
+      "pages": "Gedrukte p.3–4 en 15, gelezen in online tekstweergave",
+      "period": "Herfst 2026; niet vanzelf geldig voor aanvragen in 2027",
+      "publication": "Editie herfst 2026; exacte publicatiedag onbekend.",
+      "status": "Stedelijke publicatie op extern publicatieplatform gelezen; onderliggend reglement niet bereikbaar",
+      "finding": "Wijkpunt Kuringen en Ingrid Stas; wijkprojecten tot €5.000 met bewonerssteun. Dienst Gebiedsgerichte Werking: 011 23 94 45. Dit is een buurtregeling, geen algemene werkingssubsidie voor ons.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels",
+      "research_round": 2
+    },
+    {
+      "id": "S18",
+      "title": "Gemeente-Stadsmonitor — Stadsscan Zorg en Gezondheid",
+      "url": "https://data.gemeente-stadsmonitor.vlaanderen.be/rapporten/stadsscan/stadsscan_H06_zorg.pdf",
+      "pages": "PDF p.3 en 5 (versie/fusies), 25–26 (definitie, beperkingen, tabel)",
+      "period": "Indicatorjaar 2024; documentupdate september 2026",
+      "publication": "Laatste update september 2026 volgens colofon p.3; dat is geen datum van de meting.",
+      "status": "Gedownload; relevante pagina’s volledig gelezen; p.25–26 visueel gecontroleerd",
+      "finding": "Hasselt 8,1%, Vlaanderen 7,6% in 2024. Administratieve indicator via medicatie/zorgregistratie; geen telling van alle diabetesgevallen, geen type-2-cijfer. Fusieaanduiding op p.5. Toelichting geeft +1,5 procentpunt, afgeronde tabel 2022–2024 geeft +1,6; geen trendcijfer overgenomen.",
+      "local_path": "documenten/stadsscan-zorg-gedownload-2026-12-12.pdf",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels",
+      "research_round": 2
+    },
+    {
+      "id": "S19",
+      "title": "ELZ Zuid-Oost Limburg — stop voedingsaanbod binnen HALT2Diabetes",
+      "url": "https://www.eerstelijnszone.be/stopzetting-bov-halt2diabetes-31-december-2026",
+      "pages": "Onderdeel Halt2Diabetes",
+      "period": "Stop Vlaamse financiering nieuwe reeksen vanaf 01-01-2027; lopende reeksen apart",
+      "publication": "3 december 2026 volgens webpagina.",
+      "status": "Volledige berichttekst gelezen; geen nieuwe algemene mededeling van projecthouder gevonden",
+      "finding": "Nieuwe voedingsreeksen vanaf 2027 niet meer via Diabetes Liga gefinancierd; lopende reeksen kunnen doorgaan. Kop noemt brede stop, maar tekst gaat specifiek over voedingssessies. Niet gelijkstellen met einde van alle preventie of van de lokale afdeling eind 2027.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels",
+      "research_round": 2
+    },
+    {
+      "id": "S20",
+      "title": "ELZ Noord-Limburg — lokaal voedingsaanbod in 2027",
+      "url": "https://www.eerstelijnszone.be/gratis-voedingssessies-noord-limburg",
+      "pages": "Laatste kans / groepsaanbod 2027",
+      "period": "Aangekondigde lokale reeksen 2027",
+      "publication": "Geen publicatiedatum op de pagina vastgesteld.",
+      "status": "Webinhoud gelezen",
+      "finding": "Noord-Limburg meldt lokale voortzetting van geplande sessies in 2027 ondanks einde Vlaams aanbod. Geen bewijs voor eenzelfde aanbod, financiering of openstelling in Hasselt.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels",
+      "research_round": 2
+    },
+    {
+      "id": "S21",
+      "title": "ZOPP Limburg — contact en verschillende mailvermeldingen",
+      "url": "https://www.zopp-limburg.be/contact",
+      "pages": "Contact Limburg; vergelijking met voettekst aanbodpagina’s S14–S16",
+      "period": "Geraadpleegde webinhoud",
+      "publication": "Geen publicatiedatum vastgesteld.",
+      "status": "Contactpagina en aanbodvoetteksten gelezen",
+      "finding": "Ilgatlaan 3, 3500 Hasselt; 011 94 62 20. Contactpagina noemt info@zopp-limburg.be; aanbodpagina’s limburg@zopp.be. Beide vermeld, voorkeur niet vastgesteld.",
+      "checked_on": "2026-12-12",
+      "timezone": "Europe/Brussels",
+      "research_round": 2
+    }
+  ],
+  "failed_attempts": [
+    {
+      "url": "https://www.hasselt.be/nl/dienst-gezondheid",
+      "attempted_on": "2026-12-12",
+      "result": "Stadscontact en telefoon niet herbevestigd",
+      "explanation": "Technische toegankelijkheidsfout; geen login- of itsme-scherm waargenomen."
+    },
+    {
+      "url": "https://www.hasselt.be/nl/bestuursakkoord-en-meerjarenplan",
+      "attempted_on": "2026-12-12",
+      "result": "Recentste planversie niet vastgesteld",
+      "explanation": "Technische toegankelijkheidsfout; geen login- of itsme-scherm waargenomen."
+    },
+    {
+      "url": "https://www.hasselt.be/sites/hasselt/files/2026-06/121_amjp_stad.pdf",
+      "attempted_on": "2026-12-12",
+      "result": "Besluit 23-06-2026 niet opnieuw gelezen",
+      "explanation": "Technische toegankelijkheidsfout; geen login- of itsme-scherm waargenomen."
+    },
+    {
+      "url": "https://www.hasselt.be/sites/hasselt/files/2025-12/260_mjp_stad.pdf",
+      "attempted_on": "2026-12-12",
+      "result": "Oorspronkelijke bedragen en goedkeuringsdatum niet opnieuw gecontroleerd",
+      "explanation": "Technische toegankelijkheidsfout; geen login- of itsme-scherm waargenomen."
+    },
+    {
+      "url": "https://www.hasseltzorgstad.be/registratie-organisatie",
+      "attempted_on": "2026-12-12",
+      "result": "Oude registratielink niet bevestigd",
+      "explanation": "Technische toegankelijkheidsfout; geen login- of itsme-scherm waargenomen."
+    },
+    {
+      "url": "https://besluitvorming.hasselt.be/zittingen/25.1015.0578.3981/agenda",
+      "attempted_on": "2026-12-12",
+      "result": "Officiële agenda achter secundair signaal niet gelezen",
+      "explanation": "Technische toegankelijkheidsfout; geen login- of itsme-scherm waargenomen."
+    },
+    {
+      "url": "https://www.hasselt.be/nl/dienst-gezondheid",
+      "attempted_on": "2026-12-12",
+      "research_round": 2,
+      "result": "Contact nog niet bevestigd",
+      "explanation": "Weblezer niet bereikbaar; alternatieve rechtstreekse HTTPS-controle geeft certificaatvalidatiefout. Certificaatcontrole niet uitgeschakeld. Geen login-scherm gezien."
+    },
+    {
+      "url": "https://www.hasselt.be/nl/subsidie-wijkbudget",
+      "attempted_on": "2026-12-12",
+      "research_round": 2,
+      "result": "Volledig reglement/voorwaarden 2027 niet gelezen",
+      "explanation": "Weblezer niet bereikbaar; alternatieve rechtstreekse HTTPS-controle geeft certificaatvalidatiefout. Certificaatcontrole niet uitgeschakeld. Geen login-scherm gezien."
+    },
+    {
+      "url": "https://www.hasselt.be/nl/bestuursakkoord-en-meerjarenplan",
+      "attempted_on": "2026-12-12",
+      "research_round": 2,
+      "result": "Recentste planversie niet vastgesteld",
+      "explanation": "Weblezer niet bereikbaar; alternatieve rechtstreekse HTTPS-controle geeft certificaatvalidatiefout. Certificaatcontrole niet uitgeschakeld. Geen login-scherm gezien."
+    },
+    {
+      "url": "https://www.hogevijf.be/",
+      "attempted_on": "2026-12-12",
+      "research_round": 2,
+      "result": "Actueel eigen activiteitenaanbod niet gelezen",
+      "explanation": "Weblezer niet bereikbaar; alternatieve rechtstreekse HTTPS-controle geeft certificaatvalidatiefout. Certificaatcontrole niet uitgeschakeld. Geen login-scherm gezien."
+    }
+  ],
+  "rechecks": [
+    {
+      "source_id": "S03",
+      "checked_on": "2026-12-12",
+      "research_round": 2,
+      "action": "PDF gedownload; p.22–23 opnieuw gelezen; eerdere bevindingen bevestigd.",
+      "local_path": "documenten/beleidsplan-elz-herkenrode-2027-2032.pdf"
+    },
+    {
+      "source_id": "S04",
+      "checked_on": "2026-12-12",
+      "research_round": 2,
+      "action": "PDF gedownload; p.6 opnieuw gelezen; eerdere bevindingen bevestigd.",
+      "local_path": "documenten/omgevingsanalyse-elz-herkenrode-2026.pdf"
+    },
+    {
+      "source_id": "S05",
+      "checked_on": "2026-12-12",
+      "research_round": 2,
+      "action": "Zoekresultaat opnieuw bekeken; geen concrete datum OLE voorjaar 2027 gevonden. Geen nieuwe editie als vastgesteld gepresenteerd."
+    }
+  ]
+}

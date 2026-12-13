@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://data.gemeente-stadsmonitor.vlaanderen.be/rapporten/stadsscan/stadsscan_H06_zorg.pdf",
+    "path": "documenten/stadsscan-zorg-gedownload-2026-12-12.pdf",
+    "downloaded_on": "2026-12-12",
+    "timezone": "Europe/Brussels",
+    "bytes": 5253977,
+    "sha256": "859e07b6e30a9b12c53c8e95ccb3a360b7cddfb55c4ba8cf724fbc5cc19f8f77",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.eerstelijnszone.be/sites/default/files/beleidsplan_elz_herkenrode_2027-2032.pdf",
+    "path": "documenten/beleidsplan-elz-herkenrode-2027-2032.pdf",
+    "downloaded_on": "2026-12-12",
+    "timezone": "Europe/Brussels",
+    "bytes": 836173,
+    "sha256": "770b38ae1c8b86eaaad255fce23b0c8b1a0f1342a18a2fb9a3b028318338ea54",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://www.eerstelijnszone.be/sites/default/files/omgevingsanalyse_elz_herkenrode_2026.pdf",
+    "path": "documenten/omgevingsanalyse-elz-herkenrode-2026.pdf",
+    "downloaded_on": "2026-12-12",
+    "timezone": "Europe/Brussels",
+    "bytes": 432961,
+    "sha256": "2c90a285a54c1b40047f2d92e1997e56e63967717f617e48ea6ef3f10f8a1bac",
+    "status": "downloaded"
+  }
+]

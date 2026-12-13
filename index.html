@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Praktisch overzicht voor bestuursleden over samenwerking rond diabetesinformatie en preventie in Hasselt en Midden-Limburg." name="description"/>
+<title>Diabetes Hasselt — samenwerking en toekomst 2027 | werkdossier</title>
+<style>
+    :root {
+      --blue: #087da9;
+      --blue-dark: #07516d;
+      --blue-light: #eaf7fc;
+      --green: #147656;
+      --green-light: #eaf7f1;
+      --orange: #9a5a00;
+      --orange-light: #fff5df;
+      --red: #9b3838;
+      --red-light: #fff0ef;
+      --text: #17212b;
+      --muted: #53616d;
+      --line: #d5e1e7;
+      --page: #f3f7f9;
+      --white: #fff;
+      --radius: 16px;
+      --shadow: 0 10px 26px rgba(16, 65, 87, .08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--page);
+      font-family: Aptos, "Segoe UI", Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.58;
+    }
+    a { color: #056b98; text-underline-offset: 3px; }
+    a:hover, a:focus { color: #033f5b; }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 4px solid rgba(35, 169, 228, .30);
+      outline-offset: 3px;
+    }
+
+    .hero {
+      padding:5px 20px 5px;
+      color: white;
+      background:
+        radial-gradient(circle at 88% 20%, rgba(255,255,255,.18), transparent 24rem),
+        linear-gradient(135deg, #07516d 0%, #087da9 58%, #23a9e4 100%);
+    }
+    .hero-inner, .page, .toolbar-inner { max-width: 1080px; margin: 0 auto; }
+	.hero-inner {
+  text-align: center;
+}
+
+.hero-inner h1,
+.hero-inner .hero-text {
+  margin-left: auto;
+  margin-right: auto;
+}
+    .eyebrow {
+      margin: 0 0 7px;
+      font-size: .84rem;
+      font-weight: 800;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 900px;
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.15rem);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+    }
+    .hero-text { max-width: 840px; margin: 15px 0 0; font-size: 1.08rem; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .pill {
+      padding: 6px 11px;
+      border: 1px solid rgba(255,255,255,.38);
+      border-radius: 999px;
+      background: rgba(255,255,255,.12);
+      font-size: .86rem;
+      font-weight: 750;
+    }
+
+    .toolbar {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(9px);
+    }
+    .toolbar-inner {
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .toolbar strong { color: var(--blue-dark); font-size: .91rem; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 7px; }
+    button {
+      border: 1px solid #b8ccd6;
+      border-radius: 9px;
+      padding: 7px 11px;
+      color: var(--blue-dark);
+      background: white;
+      font: inherit;
+      font-size: .83rem;
+      font-weight: 750;
+      cursor: pointer;
+    }
+    button:hover { background: var(--blue-light); }
+
+    .page { padding: 10px 20px 65px; }
+    .intro {
+      margin-bottom: 28px;
+      padding: 21px 23px;
+      border-left: 6px solid #23a9e4;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .intro p { margin: 0; }
+    .intro p + p { margin-top: 11px; }
+    .intro strong { color: var(--blue-dark); }
+
+    section { margin-top: 30px; scroll-margin-top: 76px; }
+	#hasselt {
+  margin-top: 0;
+}
+    h2 {
+      margin: 0 0 8px;
+      color: var(--blue-dark);
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+    }
+    h3 { margin: 0 0 7px; color: var(--blue-dark); line-height: 1.25; }
+    p { margin: 7px 0 12px; }
+    ul, ol { margin: 8px 0 13px; padding-left: 1.35em; }
+    li + li { margin-top: 5px; }
+    .section-intro { max-width: 900px; margin: 0 0 16px; color: var(--muted); }
+    .small { color: var(--muted); font-size: .86rem; }
+
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .grid { display: grid; gap: 14px; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .contact-label {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    address { font-style: normal; }
+    address a { overflow-wrap: anywhere; }
+
+    .start-card {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      gap: 14px;
+      align-items: start;
+      margin-bottom: 14px;
+      border: 2px solid #86cfe8;
+      background: linear-gradient(180deg, #fff, var(--blue-light));
+    }
+    .start-icon, .step-number {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      color: white;
+      background: var(--blue);
+      font-weight: 850;
+    }
+
+    details {
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: white;
+      overflow: clip;
+    }
+    details + details { margin-top: 9px; }
+    summary {
+      padding: 14px 17px;
+      cursor: pointer;
+      color: var(--blue-dark);
+      font-weight: 800;
+      list-style-position: inside;
+    }
+    details[open] summary {
+      border-bottom: 1px solid var(--line);
+      background: #f6fbfd;
+    }
+    .details-body { padding: 14px 18px 17px; }
+    .answer {
+      margin: 12px 0;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--green-light);
+      color: #104e3b;
+    }
+    .question {
+      margin: 12px 0 0;
+      padding: 12px 14px;
+      border-left: 4px solid #23a9e4;
+      border-radius: 0 10px 10px 0;
+      background: var(--blue-light);
+    }
+    .warning {
+      margin: 15px 0;
+      padding: 14px 16px;
+      border-left: 5px solid #e09a25;
+      border-radius: 0 12px 12px 0;
+      background: var(--orange-light);
+    }
+    .warning.red { border-color: var(--red); background: var(--red-light); }
+    .source {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed #b8cbd4;
+      color: #46545f;
+      font-size: .84rem;
+    }
+    .source strong { color: var(--blue-dark); }
+
+    .source a[href^="#bron-"] {
+      font-weight: 700;
+    }
+    .source-item[id^="bron-"] {
+      scroll-margin-top: 76px;
+    }
+
+    .table-wrap {
+      margin: 10px 0;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; background: white; font-size: .88rem; }
+    th, td {
+      padding: 10px 11px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+    th { color: var(--blue-dark); background: #edf7fb; }
+    tr:last-child td { border-bottom: 0; }
+    .money { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    .partners { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+    .partner {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-top: 5px solid #23a9e4;
+      border-radius: 13px;
+      background: white;
+    }
+    .partner h3 { margin-bottom: 6px; }
+    .partner p:last-child { margin-bottom: 0; }
+
+    .steps { display: grid; gap: 13px; }
+    .step {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 14px;
+      padding: 19px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .step p:last-child { margin-bottom: 0; }
+    .do-this {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      color: #10513d;
+      background: var(--green-light);
+      font-weight: 750;
+    }
+
+    .questions {
+      margin: 0;
+      padding-left: 1.5em;
+    }
+    .questions li { padding: 7px 5px; }
+    .questions li + li { border-top: 1px solid #e5ecef; }
+
+    .source-list { display: grid; gap: 10px; }
+    .source-item {
+      padding: 14px 16px;
+      border-left: 4px solid #a4c5d3;
+      border-radius: 0 11px 11px 0;
+      background: white;
+    }
+    .source-item strong { display: block; color: var(--blue-dark); }
+    .source-item a { overflow-wrap: anywhere; }
+
+    .pdf-link {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 8px 12px;
+      border: 1px solid #86cfe8;
+      border-radius: 9px;
+      background: var(--blue-light);
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .pdf-link:hover, .pdf-link:focus { background: #d7f0fa; }
+footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .83rem;
+    }
+
+    @media (max-width: 760px) {
+      body { font-size: 17px; }
+      .grid-2, .partners { grid-template-columns: 1fr; }
+      .toolbar strong { display: none; }
+      .toolbar-inner { justify-content: center; }
+    }
+    @media (max-width: 520px) {
+      .hero { padding: 5px 15px 5px; }
+      .page { padding-inline: 13px; }
+      .intro, .card { padding: 17px; }
+      .step { grid-template-columns: 42px 1fr; padding: 16px; }
+      .step-number { width: 38px; height: 38px; }
+      button { padding: 7px 9px; font-size: .78rem; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      body { color: black; background: white; font-size: 10.5pt; }
+      .hero { padding: 18px 0; color: black; background: none; border-bottom: 3px solid var(--blue); }
+      .hero-inner, .page { max-width: none; }
+      .pill { color: black; border-color: #777; background: white; }
+      .toolbar { display: none; }
+      .page { padding: 14px 0 0; }
+      .card, .step, .partner, details { box-shadow: none; break-inside: avoid; }
+      details > .details-body { display: block !important; }
+      summary { list-style: none; }
+      a { color: black; text-decoration: none; }
+      a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
+    }
+  
+    /* Zwevende terugknop */
+    .floating-back {
+      position: fixed !important;
+      right: 18px !important;
+      bottom: 18px !important;
+      z-index: 99999 !important;
+      display: inline-flex !important;
+      align-items: center;
+      justify-content: center;
+      min-width: 108px;
+      padding: 11px 17px;
+      border: 0;
+      border-radius: 999px;
+      color: #ffffff !important;
+      background: #087da9 !important;
+      box-shadow: 0 6px 20px rgba(0,0,0,.28);
+      font: inherit;
+      font-size: .88rem;
+      font-weight: 800;
+      cursor: pointer;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+
+    .floating-back:hover,
+    .floating-back:focus {
+      background: #07516d !important;
+      color: #ffffff !important;
+    }
+
+    @media (max-width: 520px) {
+      .floating-back {
+        right: 12px !important;
+        bottom: 12px !important;
+        min-width: 94px;
+        padding: 10px 14px;
+        font-size: .82rem;
+      }
+    }
+
+    @media print {
+      .floating-back {
+        display: none !important;
+      }
+    }
+
+  
+/* Aanvulling v1.1, 12-12-2026 */
+ .dossier-nav {display:flex;flex-wrap:wrap;gap:8px 18px;padding:14px 0;}
+ .dossier-nav a {font-weight:700;}
+ .update-note {padding:12px 15px;border-left:4px solid #147656;background:#eaf7f1;border-radius:4px;margin:12px 0;}
+ .status-note {padding:12px 15px;border-left:4px solid #9a5a00;background:#fff5df;margin:12px 0;}
+ .hero .version {font-size:1rem;margin:14px auto;max-width:900px;}
+ .register article {margin:12px 0;} .register dl {margin:8px 0;}
+ .register dt {font-weight:700;color:#07516d;} .register dd {margin:0 0 8px;}
+ p,li,td {overflow-wrap:break-word;} .source-item {overflow-wrap:anywhere;}
+ @media(max-width:520px){.hero h1{font-size:1.9rem}.dossier-nav{gap:10px 15px}th,td{padding:9px}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="hero-inner">
+<h1>Samenwerking rond diabetespreventie in Hasselt en Midden-Limburg</h1>
+<p class="hero-text">Wat staat er in de plannen van Stad Hasselt, welke organisaties zijn belangrijk en welke contacten zijn er?</p>
+<p class="version"><strong>Werkdossier versie 1.4 · laatst bijgewerkt 13 december 2026 (Europe/Brussels)</strong><br/>Inhoudelijke onderzoeksronde en broncontroles: 12 december 2026 · publicatie-inrichting: 13 december 2026.</p></div>
+</header>
+<main class="page">
+<section class="intro" id="actuele-stand">
+<h2>Actuele stand voor Freddy en Eddy</h2><p class="update-note" id="publicatie"><strong>13-12-2026 · versie 1.4 — openbaar delen.</strong> Dit dossier wordt als één centrale webpagina met de bijbehorende documenten gepubliceerd. <a href="https://fredje4711.github.io/Diabetes-Hasselt-samenwerking-2027/">Vast webadres voor Eddy en andere lezers</a> · <a href="https://github.com/Fredje4711/Diabetes-Hasselt-samenwerking-2027">Bestanden op GitHub</a>. De inhoudelijke broncontroles dateren van 12 december 2026; deze publicatie is geen nieuwe onderzoeksronde.</p>
+<p><strong>Nieuw / gewijzigd 12-12-2026.</strong> Het bestaande overzicht blijft de basis. De oorspronkelijke inhoud was een algemene verkenning en is op de kopieerdatum niet gecontroleerd. De zeven hoofdstukken blijven behouden; aanvullingen, correcties en de controlegrenzen staan hieronder en bij het betreffende onderdeel.</p>
+<p><strong>Vertrekpunt van Freddy:</strong> volgens zijn informatie stopt Diabetes Liga Midden-Limburg eind 2027. Dit is projectinformatie van Freddy, geen hier onafhankelijk bevestigde externe mededeling. De nieuwe organisatievorm, samenwerking en middelen zijn nog niet beslist.</p>
+<p><strong>Eerste conclusie:</strong> bespreek met ELZ Herkenrode en Stad Hasselt vooral aansluiting bij het bestaande lokale overleg, begrijpelijke informatie en ondersteuning naar passende hulp. Dat is concreter dan onmiddellijk een nieuw preventieprogramma opstarten. Er zijn geen aangeleverde afspraken of toezeggingen in dit dossier.</p>
+<p><strong>Belangrijke correctie:</strong> Bewegen Op Verwijzing stopt volgens de projecthouder op 31 december 2026; de geplande opvolger start niet. Bouw de werking voor 2027 hier niet op. <a href="#controle-S10">Bron S10</a>.</p>
+<p><strong>Controlegrens:</strong> de stedelijke contactpagina, de online beleidsbestanden en de rechtstreekse Zorgstad-pagina’s konden technisch niet worden geopend. Dit was geen waargenomen inwonerslogin of itsme-vraag. Onbereikbaarheid bewijst niet dat een dienst of netwerk verdwenen is. De lokale PDF is wel inhoudelijk gelezen.</p>
+<nav aria-label="Inhoud werkdossier" class="dossier-nav"><a href="#zoekronde-2">Nieuwe zoekronde · 12-12-2026</a><a href="#nieuw-voor-eddy">Nieuw voor Eddy · 12-12-2026</a>
+<a href="#hasselt">1. Stadsbeleid</a><a href="#geld">2. Bedragen</a><a href="#partners">3. Partners</a><a href="#stappen">4. Stappen</a><a href="#contacten">5. Contacten</a><a href="#vragen">6. Vragen</a><a href="#bronnen">7. Startbronnen</a><a href="#onderzoek">8. Onderzoek en voorstellen</a><a href="#opvolging">9. Contactopvolging</a><a href="#controles">10. Broncontroles</a><a href="#wijzigingslog">Wijzigingen</a></nav>
+</section><section class="intro" id="zoekronde-2">
+<h2>Nieuwe zoekronde Hasselt — 12 december 2026</h2>
+<p class="update-note"><strong>Nieuw · versie 1.3 · tweede onderzoeksronde op 12-12-2026 (Europe/Brussels).</strong> Dit zijn bijkomende vondsten na de eerste ronde. “Nieuw” betekent hier nieuw in ons dossier; de publicatiedatum van elke bron staat afzonderlijk vermeld. Er is nog geen samenwerking, subsidie of deelname voor ons bevestigd.</p>
+<h3>1. ZOPP in Hasselt: een bruikbare extra partner</h3>
+<p>ZOPP biedt opstartbegeleiding, gratis vormingen en vergaderruimten voor Limburgse patiëntenverenigingen en zelfhulpgroepen. In Hasselt worden ruimten voor maximaal 35 en 8 personen beschreven. <strong>Voor Eddy:</strong> vraag naar begeleiding voor de zelfstandige werking en de voorwaarden voor een eerste overleg of activiteit. Een zaal is niet gereserveerd. <a href="#controle-S14">Aanbod en controle S14</a>.</p>
+<p>ZOPP ondersteunt ook patiëntenvertegenwoordigers in de eerstelijnszones: <strong>Ine Poelmans</strong> is hiervoor het vermelde aanspreekpunt (<a href="#controle-S15">S15</a>). Dat kan helpen om jullie stem bij ELZ Herkenrode voor te bereiden.</p>
+<h3>2. Een concrete route naar samenwerking met Jessa</h3>
+<p>ZOPP noemt Jessa in het traject <em>Zelfhulpvriendelijk Ziekenhuis</em> en begeleidt samenwerking met patiëntenverenigingen. <strong>Voor Eddy:</strong> vraag <strong>Lien Smets</strong> hoe een toekomstige zelfstandige diabeteswerking kan aansluiten, bijvoorbeeld voor bekendmaking en lotgenotencontact. De vermelding van Jessa bewijst geen akkoord met ons nieuwe initiatief. <a href="#controle-S16">Bron en contact S16</a>.</p>
+<h3>3. Wijkwerking: concreter dan alleen een beleidsvoornemen</h3>
+<p>De stedelijke wijkkrant Kuringen van <strong>herfst 2026</strong> noemt een wijkpunt en buurtwerker <strong>Ingrid Stas</strong>. Ze beschrijft ook een vernieuwd wijkbudget tot <strong>€5.000</strong> voor buurtprojecten, met vijf initiatiefnemende bewoners en vijf steunbetuigers. <strong>Voor Eddy:</strong> verken met wijkwerking een buurtgerichte proefactiviteit. Toepasbaarheid op ons voorstel en de voorwaarden voor 2027 zijn nog niet vastgesteld. Het volledige reglement kon niet worden geopend. <a href="#controle-S17">Stedelijke publicatie, p.3–4 en 15; controle S17</a>.</p>
+<p class="small">Dezelfde publicatie vermeldt itsme voor het indienen op het subsidieplatform. Dat is een afzonderlijke aanvraagprocedure; het verklaart de eerdere technische fout bij het lezen van openbare pagina’s niet. Er is niets aangevraagd.</p>
+<h3>4. Een officiële lokale onderbouwing: diabetesindicator 2024</h3>
+<p>De Stadsscan Zorg en Gezondheid, bijgewerkt in <strong>september 2026</strong>, vermeldt voor gegevensjaar <strong>2024: Hasselt 8,1%, Vlaanderen 7,6%</strong>. De indicator gebruikt medicatie- en zorgregistraties bij rechthebbenden. Het is geen volledige telling van iedereen met diabetes en geen afzonderlijk cijfer voor type 2. Het document waarschuwt dat behandeling en registratie de evolutie beïnvloeden.</p>
+<p><strong>Voor Eddy:</strong> dit onderbouwt waarom diabetes aandacht verdient; het bewijst niet welke activiteit lokaal nodig is. Vraag stad en ELZ welke wijken en groepen onvoldoende bereikt worden. <a href="documenten/stadsscan-zorg-gedownload-2026-12-12.pdf#page=25">Lees de bewaarde PDF, p.25–26</a> · <a href="#controle-S18">Definitie en controle S18</a>.</p>
+<h3>5. Nieuwe waarschuwing voor de planning: voedingssessies vanaf 2027</h3>
+<p>ELZ Zuid-Oost Limburg bericht op <strong>3 december 2026</strong> dat nieuwe gratis voedingsreeksen binnen HALT2Diabetes vanaf 2027 niet meer via Diabetes Liga gefinancierd worden; lopende reeksen worden apart behandeld. Dit bericht gaat over een aanbod en financiering, niet over het door Freddy gemelde einde van de lokale afdeling eind 2027. <a href="#controle-S19">Bron S19</a>.</p>
+<p>ELZ Noord-Limburg kondigt tegelijk lokale voortzetting van geplande reeksen in 2027 aan. Dat toont dat de lokale situatie kan verschillen; het bevestigt geen voortzetting in Hasselt. <strong>Voor Eddy:</strong> vraag Herkenrode en de stad welk voedings- en beweegaanbod in 2027 werkelijk beschikbaar blijft en wie het draagt. <a href="#controle-S20">Bron S20</a>.</p>
+<h3>Wat levert deze ronde concreet op?</h3>
+<p>Een extra ondersteuningspartner voor de nieuwe vereniging, een route naar het ziekenhuis, een concreet wijkcontact, lokale cijferonderbouwing en een gerichtere vraag over preventie in 2027. Geen nieuwe, bevestigde Hasseltse diabetesovereenkomst of toegekende steun gevonden. De eerstvolgende bruikbare gespreksingangen zijn ELZ Herkenrode, de stad en ZOPP; Eddy bepaalt de volgorde.</p>
+<p><a href="#bewaar-documenten">Drie gedownloade documenten volledig nalezen</a> · <a href="#nieuwe-contacten">Nieuwe contacten en open vragen</a> · <a href="#controles">Alle broncontroles</a></p>
+</section><section class="card" id="nieuw-voor-eddy">
+<h2>Extra voor Eddy — toegevoegd op 12 december 2026</h2>
+<p><strong>Aanvulling op het oorspronkelijke HTML-overzicht dat Freddy al aan Eddy bezorgde.</strong> Hieronder staan de belangrijkste nieuwe bevindingen uit de onderzoeksronde van 12 december 2026. Zo hoeft Eddy niet het volledige dossier opnieuw te lezen om te zien wat erbij kwam. Dit zijn onderzoeksbevindingen en gespreksvoorstellen; er zijn geen afspraken met deze partijen bevestigd.</p>
+<ol>
+<li><p><strong>Nieuw beleidsplan ELZ Herkenrode: 2027–2032.</strong> Het plan voorziet onderhoud van de Verwijswijzer, ondersteuning van bekendmakingsacties en communicatie over preventie-initiatieven. <strong>Nuttig voor Eddy:</strong> vraag of onze toekomstige diabeteswerking kan bijdragen met begrijpelijke informatie, lotgenotencontact en wegwijs maken naar professionele hulp. <a href="#controle-S03">Broncontrole 12-12-2026; PDF p.22–23</a> · <a href="#onderzoek">Verdere uitleg en voorstellen</a>.</p></li>
+<li><p><strong>Een bestaand lokaal overleg: OLE Hasselt.</strong> OLE betekent Overleg Lokale Eerstelijn. De ELZ-pagina beschrijft samenwerking met Stad Hasselt en de voorbereiding van een editie in het voorjaar van 2027; een datum staat nog niet vast in de geraadpleegde informatie. <strong>Nuttig voor Eddy:</strong> vraag Inez Beys of wij als patiënten- en vrijwilligerswerking kunnen aansluiten, en wie de juiste stadsmedewerker is. <a href="#controle-S05">Broncontrole 12-12-2026</a>.</p></li>
+<li><p><strong>Er bestaan al verwijshulpen en een aanpak voor warm doorverwijzen.</strong> ELZ Herkenrode heeft een Verwijswijzer en een kader om mensen te ondersteunen naar passende hulp. <strong>Nuttig voor Eddy:</strong> bespreek hoe onze werking kan aansluiten en welke vrijwilligerstaken passend zijn. Een nieuwe, afzonderlijke doorverwijswerking hoeft niet het vertrekpunt te zijn. <a href="#controle-S06">Verwijswijzer, controle 12-12-2026</a> · <a href="#controle-S07">Warm doorverwijzen, controle 12-12-2026</a>.</p></li>
+<li><p><strong>Praktische ondersteuning via Hasselt Helpt.</strong> Team Vrijwilligersbeleid biedt matching, advies en ondersteuning; het platform wordt als gratis beschreven. <strong>Nuttig voor Eddy:</strong> vraag welke hulp een nieuwe zelfstandige groep kan krijgen bij vrijwilligerswerving en werking. Verzekering, zaal en subsidie zijn hiermee niet toegezegd. <a href="#controle-S09">Contact en broncontrole 12-12-2026</a>.</p></li>
+<li><p><strong>Correctie van een eerder idee: Bewegen Op Verwijzing stopt eind 2026.</strong> Volgens de projecthouder start ook de geplande opvolger niet. <strong>Nuttig voor Eddy:</strong> vraag welk toegankelijk lokaal beweegaanbod in 2027 beschikbaar blijft; bouw de nieuwe werking niet op de voortzetting van dit programma. <a href="#controle-S10">Broncontrole 12-12-2026</a>.</p></li>
+</ol>
+<p><strong>Voorstel voor de openingsvraag aan ELZ:</strong> “Wij bereiden een nieuwe diabeteswerking voor tegen eind 2027. Waar kunnen onze ervaren vrijwilligers binnen uw beleidsplan 2027–2032 en het lokale overleg in Hasselt concreet bijdragen, en met wie bespreken we dat bij de stad?”</p>
+<p class="small">Deze samenvatting is toegevoegd in versie 1.2 op 12-12-2026. Zij maakt eerder op deze datum onderzochte bevindingen zichtbaarder; dit is geen nieuwe broncontrole. De eerdere zeven hoofdstukken blijven behouden.</p>
+</section><section id="hasselt">
+<h2>1. Wat is er bij Stad Hasselt interessant voor ons?</h2><p class="update-note"><strong>Nieuw / gewijzigd 12-12-2026.</strong> Beleidsaanknopingspunten gecontroleerd in de lokale aangepaste bundel, PDF p.136–137, 171–174, 192 en 224 (<a href="#controle-S01">S01</a>). Dit bevestigt beleidsvoornemens, geen toestemming voor ons project. Het stadscontact hieronder is overgenomen en nog niet opnieuw bevestigd. Zorgstad-registratie is slechts gedeeltelijk via de zoekindex onderzocht (<a href="#controle-S12">S12</a>).</p>
+<p class="section-intro">Hieronder staat alleen wat voor onze plannen bruikbaar kan zijn. Klik een onderwerp open voor de uitleg en de juiste vindplaats in de gekoppelde pdf-bestanden.</p>
+<div class="card start-card">
+<div class="start-icon">1</div>
+<div>
+<h3>Start bij de Dienst Gezondheid</h3>
+<p>Dit is het logische eerste aanspreekpunt binnen Stad Hasselt. Vraag welke lopende of geplande gezondheidsinitiatieven ruimte bieden voor een ervaren vrijwilligersorganisatie.</p>
+<address>
+<strong>Dienst Gezondheid - Stad Hasselt</strong><br/>
+            Limburgplein 1, 3500 Hasselt<br/>
+<a href="tel:+3211239436">011 23 94 36</a> ·
+            <a href="mailto:gezondheid@hasselt.be">gezondheid@hasselt.be</a><br/>
+<a href="https://www.hasselt.be/nl/dienst-gezondheid">Officiële contactpagina</a>
+</address>
+</div>
+</div>
+<details>
+<summary>De stad wil initiatieven voor de gezondheid van inwoners nemen en ondersteunen</summary>
+<div class="details-body">
+<p><strong>Wat staat er?</strong> Hasselt wil initiatieven nemen en ondersteunen voor de lichamelijke, mentale en sociale gezondheid van alle inwoners.</p>
+<div class="answer"><strong>Wat kan dit voor ons betekenen?</strong> Onze informatie over diabetes, preventieactiviteiten, infosessies en wandelingen passen inhoudelijk binnen deze doelstelling. Het plan zegt nog niet aan welke concrete initiatieven de stad denkt.</div>
+<div class="question"><strong>Te vragen:</strong> welke concrete gezondheidsinitiatieven bestaan al, welke worden nog voorbereid en waar kunnen onze vrijwilligers meehelpen?</div>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+<a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina 140<br/>
+<a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 174
+          </p>
+</div>
+</details>
+<details>
+<summary>Hasselt wil verder samenwerken met partners via Hasselt Zorgstad</summary>
+<div class="details-body">
+<p><strong>Wat staat er?</strong> De lokale beleidsbundel noemt het verder uitbouwen van Hasselt Zorgstad met partners. De zoekindex toont een registratieaanbod; actuele werking en opvolging zijn nog niet bevestigd. <a href="#controle-S12">Controle 12-12-2026</a>.</p>
+<div class="answer"><strong>Wat kan dit voor ons betekenen?</strong> Dit kan een manier zijn om niet alleen een losse activiteit te organiseren, maar deel te worden van een netwerk rond gezondheid en zorg.</div>
+<div class="question"><strong>Te vragen:</strong> wie coördineert Hasselt Zorgstad vandaag, wordt de partnerregistratie actief opgevolgd en kunnen wij nu aansluiten terwijl onze zelfstandige werking wordt voorbereid?</div>
+<p><a href="https://www.hasseltzorgstad.be/registratie-organisatie">Registratiepagina voor organisaties</a></p>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+<a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina 140<br/>
+<a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 173
+          </p>
+</div>
+</details>
+<details>
+<summary>De stad wil inwoners gemakkelijker naar medische zorg en hulp leiden</summary>
+<div class="details-body">
+<p><strong>Wat staat er?</strong> Hasselt wil binnen een sterk netwerk zorgen dat inwoners vlot toegang houden tot medische zorg en hulpverlening.</p>
+<div class="answer"><strong>Wat kan dit voor ons betekenen?</strong> Wij kunnen inwoners informeren en de weg wijzen. Huisartsen, diabeteseducatoren, diëtisten en andere zorgverleners nemen de medische beoordeling en begeleiding op.</div>
+<div class="question"><strong>Te vragen:</strong> kan onze werking worden opgenomen in een lokale lijst of netwerk waar organisaties naar elkaar doorverwijzen?</div>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+<a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina 140<br/>
+<a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 173
+          </p>
+</div>
+</details>
+<details>
+<summary>De stad wil vrijwilligers en vrijwilligersorganisaties ondersteunen</summary>
+<div class="details-body">
+<p><strong>Wat staat er?</strong> Hasselt wil vrijwilligers en organisaties samenbrengen en organisaties helpen bij hun vrijwilligerswerking.</p>
+<div class="answer"><strong>Wat kan dit voor ons betekenen?</strong> Mogelijke hulp bij het vinden, vormen en verzekeren van vrijwilligers en bij contacten met andere verenigingen.</div>
+<div class="question"><strong>Te vragen:</strong> welke praktische ondersteuning bestaat er en wie is hiervoor het juiste aanspreekpunt?</div>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+<a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina 139<br/>
+<a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 172
+          </p>
+</div>
+</details>
+<details>
+<summary>Wijken en ontmoetingscentra kunnen helpen om inwoners te bereiken</summary>
+<div class="details-body">
+<p><strong>Wat staat er?</strong> De stad werkt met wijkmanagers en buurtwerkers. Ontmoetingscentra worden omschreven als belangrijke plaatsen in wijken en deelgemeenten. Verenigingen worden betrokken bij inspraak.</p>
+<div class="answer"><strong>Wat kan dit voor ons betekenen?</strong> Infosessies, korte infomomenten en wandelgroepen kunnen dichter bij de inwoners plaatsvinden, ook buiten het stadscentrum en het ziekenhuis.</div>
+<div class="question"><strong>Te vragen:</strong> met welke wijkmanager, buurtwerker of ontmoetingscentra kunnen we een eerste kleine activiteit bespreken?</div>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+<a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina's 138 en 139<br/>
+<a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina's 137 en 171-172
+          </p>
+</div>
+</details>
+<details>
+<summary>Ook seniorenbeleid, bewegen en toegankelijke informatie bieden kansen</summary>
+<div class="details-body">
+<ul>
+<li><strong>Senioren:</strong> de stad wil senioren actief houden en activiteiten laagdrempelig tot bij hen brengen.</li>
+<li><strong>Bewegen:</strong> Hasselt wil toegankelijk sporten en zachte groepssporten ondersteunen.</li>
+<li><strong>Informatie:</strong> de stad wil digitale dienstverlening aanbieden zonder mensen uit te sluiten die liever persoonlijk of op papier geholpen worden.</li>
+</ul>
+<div class="answer"><strong>Wat kan dit voor ons betekenen?</strong> Wandelingen en eenvoudige informatie over diabetes kunnen via seniorenwerkingen, lokale dienstencentra en ontmoetingscentra worden aangeboden. Digitale informatie moet worden aangevuld met papieren uitleg en persoonlijk contact.</div>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+            Senioren: <a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 136<br/>
+            Bewegen: <a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina 156; <a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 192<br/>
+            Toegankelijke informatie: <a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina 185; <a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 224
+          </p>
+</div>
+</details>
+</section>
+<section id="geld">
+<h2>2. Wat zeggen de bedragen in de plannen?</h2><p class="update-note"><strong>Nieuw / gewijzigd 12-12-2026.</strong> Alleen de aangepaste bedragen zijn in de lokale PDF herbevestigd (<a href="#controle-S01">S01</a>). De oorspronkelijke bedragen en de vergelijkingen zijn bewaard uit de startversie, maar niet opnieuw geverifieerd. De lokale bundel is geen bewijs dat dit op 12-12-2026 de recentste begrotingsversie is. Zie ook het onbevestigde signaal over een tweede aanpassing (<a href="#controle-S13">S13</a>).</p>
+<p class="section-intro">De bedragen tonen waar de stad geld voor voorziet. Ze zeggen niet hoeveel geld naar één bepaald project of één vereniging gaat. Voor ons is vooral belangrijk dat we aan de stad vragen welke activiteiten erachter zitten en of we daaraan kunnen meewerken.</p>
+<details>
+<summary>Geld voor lichamelijke, mentale en sociale gezondheid</summary>
+<div class="details-body">
+<div class="table-wrap">
+<table>
+<thead><tr><th>Plan</th><th class="money">Bedrag per jaar</th><th class="money">Totaal over 6 jaar</th></tr></thead>
+<tbody>
+<tr><td>Oorspronkelijk plan</td><td class="money">€197.340</td><td class="money">€1.184.040</td></tr>
+<tr><td>Aangepast plan</td><td class="money">€212.369</td><td class="money">€1.274.214</td></tr>
+<tr><td><strong>Verhoging</strong></td><td class="money"><strong>€15.029 per jaar</strong></td><td class="money"><strong>€90.174</strong></td></tr>
+</tbody>
+</table>
+</div>
+<div class="answer"><strong>Gewijzigd 12-12-2026:</strong> de lokale aangepaste bundel bevat €212.369 per jaar aan exploitatie-uitgaven bij actie AC000106. De verhoging ten opzichte van het oorspronkelijke plan hierboven is nog niet opnieuw gecontroleerd. Dit is geen vrij subsidiebedrag voor onze vereniging.</div>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+<a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina 140<br/>
+<a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 174
+          </p>
+</div>
+</details>
+<details>
+<summary>Apart overzicht: gezondheidspromotie en ziektepreventie</summary>
+<div class="details-body">
+<div class="table-wrap">
+<table>
+<thead><tr><th>Jaar</th><th class="money">Oorspronkelijk</th><th class="money">Aangepast</th></tr></thead>
+<tbody>
+<tr><td>2026</td><td class="money">€197.610</td><td class="money">€150.075</td></tr>
+<tr><td>2027</td><td class="money">€202.610</td><td class="money">€180.110</td></tr>
+<tr><td>2028</td><td class="money">€202.610</td><td class="money">€180.110</td></tr>
+<tr><td>2029</td><td class="money">€190.610</td><td class="money">€168.110</td></tr>
+<tr><td>2030</td><td class="money">€190.610</td><td class="money">€168.110</td></tr>
+<tr><td>2031</td><td class="money">€190.610</td><td class="money">€160.610</td></tr>
+</tbody>
+</table>
+</div>
+<p>De vergelijking uit de startversie suggereert lagere bedragen in dit overzicht en een hoger breed actiebedrag. Alleen de aangepaste cijfers zijn op 12-12-2026 lokaal herbevestigd; de richting en omvang van de wijzigingen blijven te controleren aan het oorspronkelijke plan.</p>
+<div class="answer"><strong>Gewijzigd 12-12-2026:</strong> actie AC000106 en beleidsveld BV0985 gebruiken verschillende indelingen. Zonder uitsplitsing mogen deze bedragen niet worden opgeteld of als dezelfde geldpot behandeld. Vraag welke uitgaven, subsidies en uitvoerders erachter zitten. De bedragen bij “Oorspronkelijk” blijven ongecontroleerde startgegevens.</div>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+<a href="#bron-meerjarenplan" title="Ga naar bron 7: oorspronkelijk meerjarenplan"><em>meerjarenplan 2026_2031 Hasselt_16122025.pdf</em></a> - pdf-pagina 241<br/>
+<a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 291
+          </p>
+</div>
+</details>
+<details>
+<summary>Andere bedragen die voor onze gesprekken nuttig zijn</summary>
+<div class="details-body">
+<ul>
+<li><strong>Vrijwilligerswerking:</strong> van €193.262 in 2026 tot €202.146 in 2031. Dit gaat over de volledige vrijwilligerswerking van de stad, niet alleen over gezondheidsverenigingen.</li>
+<li><strong>Hasselt Zorgstad:</strong> jaarlijkse uitgaven van €12.700 in 2026 tot €13.150 in 2031. Dit is een kleine aparte post die toont dat Hasselt Zorgstad in het plan blijft staan.</li>
+<li><strong>Ontmoetingscentra:</strong> naast de gewone jaarlijkse werking zijn vooral in 2027 en 2028 grote investeringen voorzien: €3.040.000 en €2.149.332.</li>
+<li><strong>Gewijzigd 12-12-2026 — toegankelijk sportaanbod en infrastructuur:</strong> €379.358 in 2026 tot €416.560 in 2031 bij AC000157. Dit betreft ondersteuning van sport- en vrijetijdsverenigingen, waaronder subsidiemechanismen en vergunningentrajecten; het is geen specifiek diabetes- of wandelbudget. Lokale PDF p.192.</li>
+</ul>
+<div class="answer"><strong>Concreet voor ons:</strong> deze bedragen zijn geen geld dat voor ons klaarstaat. Ze tonen wel dat vrijwilligers, ontmoetingscentra, Hasselt Zorgstad en toegankelijk bewegen echte onderdelen van het stadsplan zijn. Dat geeft ons meerdere mogelijkheden om samenwerking te bespreken.</div>
+<p class="source"><strong>Waar terug te vinden?</strong><br/>
+            Vrijwilligers en ontmoetingscentra: <a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 172<br/>
+            Hasselt Zorgstad: <a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 173<br/>
+            Sport en bewegen: <a href="#bron-aangepaste-bundel" title="Ga naar bron 7: volledige aangepaste bundel"><em>Bundel_AMJP1_2026-2031.pdf</em></a> - pdf-pagina 192
+          </p>
+</div>
+</details>
+</section>
+<section id="partners">
+<h2>3. Wie kan ons verder helpen?</h2><p class="update-note"><strong>Nieuw / gewijzigd 12-12-2026.</strong> ELZ-contact en het nieuwe beleidsplan zijn onderzocht (<a href="#controle-S02">S02</a>, <a href="#controle-S03">S03</a>). HALT2Diabetes is niet als lopend Hasselts project aangetoond (<a href="#controle-S11">S11</a>). Het voorbeeld Tongeren-Borgloon en de persoonlijke contactgegevens daar zijn in deze ronde niet opnieuw gecontroleerd.</p>
+<p class="section-intro">Stad Hasselt is de plaatselijke ingang. De volgende organisaties zijn nodig om te weten wat er in de regio al bestaat en waar onze vrijwilligers werkelijk iets kunnen toevoegen.</p>
+<div class="partners">
+<article class="partner">
+<h3>Eerstelijnszone Herkenrode</h3>
+<p>Brengt in Alken, Diepenbeek, Hasselt, Herk-de-Stad en Zonhoven onder meer lokale besturen, huisartsen, apothekers, diëtisten, welzijnsorganisaties, patiënten en vrijwilligers samen.</p>
+<p><strong>Waarom belangrijk?</strong> Hier kunnen we vragen om mee te werken aan diabetespreventie, duidelijke informatie en goede doorverwijzing naar zorgverleners.</p>
+<p><a href="https://www.eerstelijnszone.be/over-elz-herkenrode-0">Bekijk de werking van ELZ Herkenrode</a></p>
+</article>
+<article class="partner">
+<h3>Gezondheidsmakers Limburg</h3>
+<p>Helpt lokale besturen en organisaties met betrouwbare methodes, materialen, vorming en contacten rond preventieve gezondheid.</p>
+<p><strong>Waarom belangrijk?</strong> Zij kunnen zeggen welke preventieprojecten al lopen en wie ze in onze regio uitvoert.</p>
+<p><a href="https://gezondheidsmakers.be/contact">Bekijk de contactpagina</a></p>
+</article>
+<article class="partner">
+<h3>Tongeren-Borgloon</h3>
+<p>Het lokale bestuur en Eerstelijnszone Zuid-Oost Limburg voeren in 2026 HALT2Diabetes uit, met begeleiding via huisarts en diabeteseducator.</p>
+<p><strong>Waarom belangrijk?</strong> Dit is een concreet voorbeeld binnen ons ruime werkingsgebied. We kunnen vragen hoe de samenwerking praktisch verloopt en waar vrijwilligers nuttig zijn.</p>
+<p><a href="https://www.tongeren-borgloon.be/halt2diabetes">Bekijk het project in Tongeren-Borgloon</a></p>
+</article>
+<article class="partner"><h3>Bewegen Op Verwijzing: stopt eind 2026</h3><p><strong>Correctie 12-12-2026:</strong> de projecthouder meldt de stopzetting op 31 december 2026. Leefstijl op Verwijzing start evenmin.</p><p><strong>Gevolg voor 2027:</strong> het eerdere idee om wandelactiviteiten aan dit programma te koppelen vervalt als uitgangspunt. Vraag stad en ELZ welk lokaal beweegaanbod dan beschikbaar is.</p><p><a href="#controle-S10">Gelezen bron en controlegrens (S10)</a></p></article>
+</div>
+<div class="warning red"><strong>Gewijzigd 12-12-2026 — HALT2Diabetes:</strong> Diabetes Liga coördineert dit programma. Herkenrode staat niet in de geraadpleegde actieve regiolijst; lokale voorbereiding is daarmee niet uitgesloten. Deelname van onze groep, voortzetting na 2027 en voorwaarden voor naam- en materiaalgebruik zijn open vragen. De eerdere stellige passage over “onze afscheiding” en gebruiksrechten is vervangen: de organisatievorm en concrete rechten zijn hier niet vastgesteld. Vraag vóór gebruik naar de toepasselijke voorwaarden bij de projecthouder. <a href="#controle-S11">Bron S11</a>.<p><strong>Extra controle 12-12-2026, ronde 2:</strong> voor planning in 2027 moet ook de financieringswijziging van de voedingssessies worden meegenomen. Zie <a href="#zoekronde-2">de nieuwe zoekronde</a>. Vraag naar het concrete lokale vervolg.</p></div>
+</section>
+<section id="stappen">
+<h2>4. Wat doen we eerst? Vijf stappen</h2><p class="update-note"><strong>Nieuw / gewijzigd 12-12-2026.</strong> Dit zijn voorstellen voor Eddy, geen uitgevoerde stappen of gemaakte afspraken. Begin met een korte behoefteverkenning bij ELZ en stad; vraag naar OLE Hasselt voorjaar 2027 (<a href="#controle-S05">S05</a>). De volgorde kan Eddy aanpassen aan bestaande contacten die later worden aangeleverd.</p>
+<p class="section-intro">Deze gesprekken dienen om te luisteren en informatie te verzamelen. We hoeven nog geen volledig project of subsidieaanvraag mee te nemen.</p>
+<div class="steps">
+<article class="step">
+<div class="step-number">1</div>
+<div>
+<h3>Eerstelijnszone Herkenrode contacteren</h3>
+<p>Vraag hoe onze vrijwilligers kunnen aansluiten bij diabetespreventie, duidelijke gezondheidsinformatie en doorverwijzing. Vraag ook wat de regionale plannen rond HALT2Diabetes zijn.</p>
+<div class="do-this">Eerste concrete actie: vraag een gesprek met Inez Beys.</div>
+</div>
+</article>
+<article class="step">
+<div class="step-number">2</div>
+<div>
+<h3>Dienst Gezondheid van Stad Hasselt spreken</h3>
+<p>Vraag welke bestaande of geplande gezondheidsinitiatieven bij onze werking passen en wie Hasselt Zorgstad momenteel coördineert.</p>
+<div class="do-this">Benadruk dat we eerst willen meewerken en nog niet komen voor financiële steun.</div>
+</div>
+</article>
+<article class="step">
+<div class="step-number">3</div>
+<div>
+<h3>Gezondheidsmakers Limburg raadplegen</h3>
+<p>Vraag welke projecten, materialen en preventiewerkers actief zijn in Hasselt en Midden-Limburg en waar vrijwilligers nog ontbreken.</p>
+<div class="do-this">Vraag naar de medewerker die Hasselt en onze regio opvolgt.</div>
+</div>
+</article>
+<article class="step">
+<div class="step-number">4</div>
+<div>
+<h3>Leren van Tongeren-Borgloon</h3>
+<p>Gewijzigd 12-12-2026, ronde 2: vraag hoe de voedingssessies na de aangekondigde financieringsstop worden afgerond of lokaal verdergezet, en welke lessen bruikbaar zijn voor Hasselt. Zie de nieuwe bron S19.</p>
+<div class="do-this">Gebruik dit gesprek om te leren; beloof nog geen samenwerking na 2027.</div>
+</div>
+</article>
+<article class="step">
+<div class="step-number">5</div>
+<div>
+<h3>De informatie samenleggen</h3>
+<p>Bekijk na de afzonderlijke gesprekken welke behoefte telkens terugkomt. Stel daarna één gezamenlijk overleg voor met Stad Hasselt, ELZ Herkenrode en Gezondheidsmakers.</p>
+<div class="do-this">Gewenst resultaat: één duidelijke taak voor onze vrijwilligers en één kleine activiteit om de samenwerking te testen.</div>
+</div>
+</article>
+</div>
+</section>
+<section id="contacten">
+<h2>5. Contactgegevens</h2><p class="update-note"><strong>Nieuw / gewijzigd 12-12-2026.</strong> Contactstatus bij alle partijen: onbekend; er zijn nog geen verslagen aangeleverd. De controle van gegevens verschilt per kaart. Zie <a href="#opvolging">het contactregister</a> voor open vragen, verantwoordelijke en termijnen.</p>
+<div class="grid grid-2">
+<article class="card">
+<p class="contact-label">Stad Hasselt</p>
+<h3>Dienst Gezondheid</h3>
+<address>
+            Limburgplein 1, 3500 Hasselt<br/>
+<a href="tel:+3211239436">011 23 94 36</a><br/>
+<a href="mailto:gezondheid@hasselt.be">gezondheid@hasselt.be</a><br/>
+<a href="https://www.hasselt.be/nl/dienst-gezondheid">Officiële contactpagina</a>
+</address>
+<p class="status-note">Overgenomen startgegevens. Controlepoging 12-12-2026 mislukt; naam van bevoegde medewerker, nummer en e-mailadres niet herbevestigd.</p></article>
+<article class="card">
+<p class="contact-label">Eerstelijnszone Herkenrode</p>
+<h3>Inez Beys</h3>
+<address>
+            Senior stafmedewerker<br/>
+<a href="tel:+32490578772">0490 57 87 72</a><br/>
+<a href="mailto:inez.beys@elzherkenrode.be">inez.beys@elzherkenrode.be</a><br/>
+            Algemeen: <a href="mailto:info@elzherkenrode.be">info@elzherkenrode.be</a>
+</address>
+<p class="status-note">Gecontroleerd 12-12-2026: naam, rol, persoonlijk e-mailadres en telefoon op S02. Algemeen adres bevestigd op de ELZ-homepagina. Controleer opnieuw vóór effectief contact.</p></article>
+<article class="card">
+<p class="contact-label">Preventie</p>
+<h3>Gezondheidsmakers Limburg</h3>
+<address>
+            Universiteitslaan 3, 3500 Hasselt<br/>
+<a href="tel:+3236051582">03 605 15 82</a><br/>
+<a href="mailto:info@gezondheidsmakers.be">info@gezondheidsmakers.be</a><br/>
+<a href="https://gezondheidsmakers.be/contact">Contactpagina</a>
+</address>
+<p class="status-note">Gecontroleerd 12-12-2026: antenneadres en algemeen telefoonnummer op S08. Het hieronder bewaarde algemene e-mailadres is op deze pagina niet herbevestigd. Regionale dossierhouder onbekend.</p></article>
+<article class="card">
+<p class="contact-label">Voorbeeld Tongeren-Borgloon</p>
+<h3>Nele Froidmont</h3>
+<address>
+            Diabeteseducator<br/>
+<a href="tel:+32474998658">0474 99 86 58</a><br/>
+<a href="mailto:info@dietistenele.be">info@dietistenele.be</a><br/>
+            Stad: <a href="mailto:info@tongerenborgloon.be">info@tongerenborgloon.be</a>
+</address>
+<p class="status-note">Overgenomen startgegevens; in deze ronde niet gecontroleerd. Persoon, telefoon, mail en aanbod eerst opnieuw verifiëren.</p></article>
+</div>
+</section>
+<section id="vragen">
+<h2>6. Tien vragen om mee te nemen</h2><p class="update-note"><strong>Nieuw / gewijzigd 12-12-2026.</strong> De vraag over Bewegen Op Verwijzing is aangepast wegens de aangekondigde stopzetting (<a href="#controle-S10">S10</a>). Vraag ook welke organisatievorm nodig is voor ondersteuning en wie in 2027 het lokale aanbod coördineert.</p>
+<div class="card">
+<ol class="questions">
+<li>Welke initiatieven rond gezonde leefstijl en diabetespreventie lopen al of worden voorbereid?</li>
+<li>Waar ziet u een nuttige taak voor onze ervaren vrijwilligers?</li>
+<li>Welke inwoners of doelgroepen worden vandaag onvoldoende bereikt?</li>
+<li>Wie volgt binnen Stad Hasselt de gezondheidsinitiatieven en Hasselt Zorgstad op?</li>
+<li>Kunnen wij deelnemen aan een werkgroep, overleg of netwerk?</li>
+<li>Hoe werken Stad Hasselt, de eerstelijnszone en Gezondheidsmakers momenteel samen?</li>
+<li>Welk toegankelijk wandel- en beweegaanbod blijft in 2027 beschikbaar na het stoppen van Bewegen Op Verwijzing, en kan onze werking daarbij aansluiten?</li>
+<li>Kunnen we samenwerken met wijkmanagers, ontmoetingscentra of lokale dienstencentra?</li>
+<li>Welke afspraken zijn nodig om inwoners correct naar professionele zorg door te verwijzen?</li>
+<li>Welke kleine eerste activiteit zou volgens u werkelijk nuttig zijn?</li>
+</ol>
+</div>
+</section>
+<section id="bronnen">
+<h2>7. Pdf-bestanden en internetbronnen</h2><p class="update-note"><strong>Nieuw / gewijzigd 12-12-2026.</strong> Dit hoofdstuk bewaart de startverwijzingen. Goedkeuringsdatums bij de twee online stadsdocumenten zijn overgenomen, niet opnieuw bevestigd. De lokale bundel telt 292 pagina’s. De werkelijk gelezen bronnen en mislukte pogingen staan in <a href="#controles">hoofdstuk 10</a>. Een bronlink alleen betekent geen actuele controle.</p>
+<p class="section-intro">Bij elke vermelding “Waar terug te vinden?” kunt u op de bestandsnaam klikken. U springt dan naar de juiste bron hieronder. Van hieruit kunt u het betreffende pdf-bestand openen. Bij iedere verwijzing staat ook het paginanummer dat de pdf-lezer toont.</p>
+<div class="source-list">
+<div class="source-item" id="bron-meerjarenplan">
+<strong>meerjarenplan 2026_2031 Hasselt_16122025.pdf</strong>
+          Het oorspronkelijke volledige meerjarenplan, goedgekeurd op 16 december 2025. Relevante pdf-pagina's in dit overzicht: 138-140, 156, 185 en 241.<br/>
+<a href="https://www.hasselt.be/sites/hasselt/files/2025-12/260_mjp_stad.pdf">Bekijk het officiële bestand op hasselt.be</a>
+</div>
+<div class="source-item" id="bron-besluit-aanpassing">
+<strong>aanpassing meerjarenplan 2026_2031 Hasselt_23062026.pdf</strong>
+          Het gemeenteraadsbesluit van 23 juni 2026. Pdf-pagina 1 vermeldt de goedkeuring; pdf-pagina 2 stelt de aanpassing vast en verwijst naar de volledige bundel.<br/>
+<a href="https://www.hasselt.be/sites/hasselt/files/2026-06/121_amjp_stad.pdf">Bekijk het officiële besluit op hasselt.be</a>
+</div>
+<div class="source-item" id="bron-aangepaste-bundel">
+<strong>Bundel_AMJP1_2026-2031.pdf</strong>
+          De volledige aangepaste bundel van 292 pdf-pagina's. Relevante pdf-pagina's in dit overzicht: 136-137, 171-174, 192, 224 en 291.<br/>
+<a class="pdf-link" href="Bundel_AMJP1_2026-2031.pdf" rel="noopener" target="_blank">Open de volledige aangepaste bundel</a>
+</div>
+<div class="source-item">
+<strong>Algemene pagina van Stad Hasselt</strong>
+<a href="https://www.hasselt.be/nl/bestuursakkoord-en-meerjarenplan">Bestuursakkoord en meerjarenplan</a>
+</div>
+<div class="source-item">
+<strong>Andere officiële informatie</strong>
+<a href="https://www.eerstelijnszone.be/over-elz-herkenrode-0">Eerstelijnszone Herkenrode</a> ·
+          <a href="https://gezondheidsmakers.be/">Gezondheidsmakers</a> ·
+          <a href="https://www.departementzorg.be/nl/lokaal-preventiebeleid">Lokaal preventiebeleid</a> ·
+          <a href="https://www.gezondleven.be/projecten/bewegen-op-verwijzing">Bewegen Op Verwijzing</a> ·
+          <a href="https://preventiemethodieken.be/halt2diabetes">HALT2Diabetes</a>
+</div> </div>
+<div class="card" id="bewaar-documenten" style="margin-top:16px"><h3>Volledig nalezen: lokaal bewaarde documenten</h3><p class="update-note">Nieuw 12-12-2026, ronde 2. De PDF’s zijn ongewijzigd gedownload. Download- en controledatum zijn geen publicatiedatum. Bron-URL, bestandsgrootte en SHA-256 staan in het <a href="onderzoek/2026-12-12/downloads-ronde2.json">downloadregister</a>.</p><ul>
+<li><a href="documenten/beleidsplan-elz-herkenrode-2027-2032.pdf">Beleidsplan ELZ Herkenrode 2027–2032 — 27 pagina’s</a>. Relevante p.22–23 opnieuw gelezen bij deze download. <a href="#controle-S03">Oorspronkelijke broncontrole</a>.</li>
+<li><a href="documenten/omgevingsanalyse-elz-herkenrode-2026.pdf">Omgevingsanalyse ELZ Herkenrode 2026 — 14 pagina’s</a>. Relevante p.6 opnieuw gelezen. <a href="#controle-S04">Oorspronkelijke broncontrole</a>.</li>
+<li><a href="documenten/stadsscan-zorg-gedownload-2026-12-12.pdf">Stadsscan Zorg en Gezondheid — update september 2026, 94 pagina’s</a>. Diabetes: p.25–26. <a href="#controle-S18">Nieuwe broncontrole en beperkingen</a>.</li></ul>
+<p>De oorspronkelijke lokale <a href="Bundel_AMJP1_2026-2031.pdf">Hasseltse beleidsbundel</a> blijft op dezelfde plaats staan. Alle lokale documentlinks zijn relatief, zodat de map later als geheel kan worden gedeeld.</p></div></section>
+<section id="onderzoek"><h2>8. Verdiepend onderzoek en mogelijke samenwerking</h2>
+<p class="update-note">Nieuw 12-12-2026 · eerste gerichte ronde; voorstellen hieronder zijn nog met niemand afgestemd.</p>
+<div class="card"><h3>Beoordeling en onderzoeksplan</h3>
+<p>De eerste zeven hoofdstukken geven nuttige gespreksthema’s en beleidsingangen. Wat ontbrak: bewijs van plaatselijke uitvoering, de overgang naar 2027, voorwaarden voor ondersteuning, een duidelijke vrijwilligersrol en opvolging van echte contacten. Preventie van type 2 en ondersteuning van mensen die al diabetes hebben vragen bovendien een verschillende invulling; de nieuwe werking hoeft niet beperkt te blijven tot preventie.</p>
+<ol>
+<li><strong>Stad en uitvoering:</strong> toets beleidsacties aan lopende activiteiten, bevoegde medewerker, reglementen en planversie voor 2027. Eerste ronde: lokale bundel nagelezen; online stadscontrole nog open.</li>
+<li><strong>Bestaand netwerk en behoefte:</strong> zoek aansluiting bij ELZ en OLE, onderzoek lokale knelpunten. Eerste ronde: plan 2027–2032, analyse 2026, OLE en verwijshulpen gelezen.</li>
+<li><strong>Praktische haalbaarheid:</strong> onderzoek zaal, communicatie, vrijwilligerswerving, begeleiding en kosten; laat stad verduidelijken welke verenigingsvorm en aanvraagtermijnen gelden. Eerste ronde: vrijwilligersdienst gevonden; reglementen en zalen nog open.</li>
+<li><strong>Een proef en continuïteit:</strong> kies na Eddy’s gesprekken één behoefte, bepaal partnerrollen en evalueer een kleine activiteit. Organisatievorm, middelen, naam en materiaalgebruik vóór eind 2027 apart uitklaren.</li>
+</ol></div>
+<div class="grid grid-2" style="margin-top:14px">
+<article class="card"><h3>Een concrete ingang: OLE Hasselt</h3>
+<p>ELZ beschrijft een bestaand lokaal overleg met Stad Hasselt. De terugblik noemt LDC Hogevijf als locatie in mei 2026. Voor voorjaar 2027 wordt een nieuwe editie voorbereid; een datum is nog niet gepubliceerd.</p>
+<p><strong>Voorstel voor Eddy:</strong> vraag of een vertegenwoordiger van onze patiënten- en vrijwilligerswerking kan aansluiten, en wie de lokale zorg- en welzijnspartners samenbrengt. Deelname of een plaats op de agenda is niet toegezegd.</p><p class="source">Broncontrole 12-12-2026: <a href="#controle-S05">S05</a>. De activiteiten zijn bronvermeldingen, geen gesprekken met ons.</p></article>
+<article class="card"><h3>Het ELZ-plan past bij informatie en toeleiding</h3>
+<p>Het plan 2027–2032 voorziet onderhoud van de Verwijswijzer, ondersteuning van bekendmakingsacties en communicatie over preventie-initiatieven. Het doelstellingenkader is volgens het document op 24 maart 2026 goedgekeurd.</p>
+<p><strong>Voorstel:</strong> bespreek een eenvoudige beschrijving van onze toekomstige werking, mogelijke opname in de verwijshulpen en gezamenlijke bekendmaking. Dat vraagt afstemming; het plan kent ons geen middelen toe.</p><p class="source">Broncontrole 12-12-2026: <a href="#controle-S03">S03</a>, PDF p.22–23. De geografische afbakening omvat ook Kortessem sinds de fusie, PDF p.3.</p></article>
+<article class="card"><h3>Een behoefte die verder onderzoek verdient</h3>
+<p>De omgevingsanalyse signaleert drempels door kosten, taal, mobiliteit en digitale uitsluiting. Het gaat om regionale bevragingsbevindingen, niet om gemeten diabetesnoden in elke Hasseltse wijk.</p>
+<p><strong>Voorstel:</strong> laat stad en lokale partners één doelgroep en wijk aanwijzen waar eenvoudige informatie en persoonlijk onthaal nuttig zijn. Voorzie ook papier en telefonische uitleg.</p><p class="source">Broncontrole 12-12-2026: <a href="#controle-S04">S04</a>, PDF p.6. Geen eigen prevalentie- of doelgroepcijfers berekend.</p></article>
+<article class="card"><h3>Vrijwilligers: al een praktische ingang</h3>
+<p>Hasselt Helpt biedt matching, advies en ondersteuning. Het platform wordt als gratis beschreven. Dat kan helpen bij het vinden en ondersteunen van vrijwilligers.</p>
+<p><strong>Te vragen:</strong> welke ondersteuning geldt voor een nieuwe zelfstandige groep, welke vorming is bruikbaar en wie verduidelijkt verzekering en verantwoordelijkheid? Gratis platformgebruik is geen toezegging van verzekering, zaal of subsidie.</p><p class="source">Broncontrole 12-12-2026: <a href="#controle-S09">S09</a>. Contact: vrijwilligers@hasselt.be, 011 23 90 00.</p></article>
+</div>
+<div class="card" style="margin-top:14px"><h3>Drie haalbare proefvoorstellen om te bespreken</h3>
+<ol>
+<li><strong>Een informatie- en ontmoetingsmoment:</strong> een lokale gastlocatie, een professional voor inhoudelijke uitleg, en vrijwilligers voor onthaal, ervaringen en wegwijs maken. Vraag eerst doelgroep, zaalprijs, toegankelijkheid, communicatie en inhoudelijke begeleider.</li>
+<li><strong>Een rustige wandeling met ontmoeting:</strong> koppel aan bestaand lokaal aanbod dat in 2027 beschikbaar blijft. Vraag een lokale trekker, toegankelijke route, begeleiding en afspraken over kosten en verantwoordelijkheid. Veronderstel geen vervolg van Bewegen Op Verwijzing.</li>
+<li><strong>Een eenvoudige wegwijzer naar hulp en lotgenotencontact:</strong> maak samen met ELZ een korte, begrijpelijke kaart met gecontroleerde aanspreekpunten. Vraag welke rol vrijwilligers mogen opnemen en hoe de informatie later wordt bijgehouden. De ELZ heeft al een Verwijswijzer en een kader voor warm doorverwijzen; voorkom dubbel werk (<a href="#controle-S06">S06</a>, <a href="#controle-S07">S07</a>).</li>
+</ol>
+<p><strong>Voorwaarde voor een keuze:</strong> een partner bevestigt de behoefte en er is een haalbare taakverdeling. Vrijwilligers kunnen onthalen en ondersteunen; medische beoordeling en individuele behandeling blijven bij bevoegde zorgverleners. Beoordeel een proef op bereik, toegankelijkheid, ervaringen en vrijwilligerstijd, zonder zelf medische resultaten te claimen.</p></div>
+<div class="warning"><h3>Wat is nog niet bewezen?</h3>
+<ul><li>Een lopend of gepland HALT2Diabetes-project in Hasselt/Herkenrode. De gepubliceerde regiolijst noemt Herkenrode niet; vraag naar lokale voorbereiding en voorwaarden (<a href="#controle-S11">S11</a>). <strong>Aangevuld 12-12-2026, ronde 2:</strong> controleer ook de aangekondigde wijziging van financiering van het voedingsaanbod (<a href="#controle-S19">S19</a>); een lokale uitzondering elders geldt niet automatisch hier (<a href="#controle-S20">S20</a>).</li>
+<li>Wie Hasselt Zorgstad vandaag coördineert en of nieuwe partners actief worden opgevolgd. Alleen geïndexeerde registratie-informatie kon worden gelezen (<a href="#controle-S12">S12</a>).</li>
+<li>De meest recente stedelijke begroting, geschikte subsidieregeling, erkenningsvoorwaarden, aanvraagdeadline, goedkope zaal of toegezegde communicatiehulp. Beleidsbedragen beantwoorden deze vragen niet. <strong>Aangevuld 12-12-2026:</strong> een wijkbudget als mogelijke ingang gevonden (<a href="#controle-S17">S17</a>); passende voorwaarden voor ons project nog niet vastgesteld.</li>
+<li>Een tweede planaanpassing: een secundaire agenda noemt behandeling op 15 december 2026. Dat ligt na deze controle en bewijst geen genomen besluit. Bij hervatting officieel besluit en bijlagen controleren (<a href="#controle-S13">S13</a>).</li>
+<li>De concrete rol van Jessa, PXL, lokale dienstencentra, huisartsen en diëtisten bij ons initiatief. Dit zijn mogelijke partners; beschikbaarheid en engagement zijn niet onderzocht of bevestigd.</li></ul></div>
+<div class="card"><h3>Volgende acties en beslismomenten</h3>
+<ol><li><strong>Freddy, ter voorbereiding:</strong> vat doelgroep, gewenste activiteiten, beschikbare vrijwilligers en de overgang eind 2027 samen op één blad. Benoem wat nog beslist moet worden.</li>
+<li><strong>Eddy, bij een geschikt contactmoment:</strong> vraag Inez Beys naar OLE voorjaar 2027, lokale preventie en het juiste stadscontact. Vraag de stad naar actuele projecten, Zorgstad-coördinatie, praktische ondersteuning en voorwaarden. Controleer contactgegevens opnieuw vóór gebruik.</li>
+<li><strong>Vervolgonderzoek na antwoorden:</strong> controleer genoemde reglementen, lokaties, uitvoerders en termijnen. Onderzoek daarna gericht de genoemde zorg- en wijkpartners en eventueel het voorbeeld Tongeren-Borgloon.</li>
+<li><strong>Na de eerste gesprekken, voorstel zonder afgesproken datum:</strong> Freddy en Eddy kiezen één proef met een bevestigde partnerrol en een eenvoudige kostenraming. Beslis daarna over voortzetting en organisatie tegen eind 2027.</li></ol>
+<p>Er is geen contactdatum, uitvoeringstermijn of automatisch controlemoment afgesproken. Bij nieuwe correspondentie worden gebeurtenisdatum en verwerkingsdatum apart vastgelegd; onbekende datums blijven onbekend.</p></div>
+</section><section id="opvolging"><h2>9. Contactopvolging</h2><p class="update-note">Nieuw 12-12-2026. Een ontbrekend verslag bewijst niet dat er nooit contact was. Daarom is de startstatus overal onbekend. Geen van onderstaande partijen is door dit onderzoek benaderd.</p><p>Na nieuwe informatie gebruiken we: nog te benaderen / benaderd / antwoord ontvangen / afspraak / afgerond. Een partij wordt pas “nog te benaderen” wanneer Freddy of Eddy bevestigt dat dit klopt.</p><div class="register"><article class="card"><h3>Stad Hasselt – gezondheidsdienst</h3><dl><dt>Rol en bron</dt><dd>Stedelijk beleid en mogelijke praktische samenwerking. Overgenomen contactkaart; officiële pagina niet bereikbaar.</dd><dt>Contactstatus en datums</dt><dd>Onbekend. Gespreks-/gebeurtenisdatum: niet aangeleverd. Register aangemaakt/verwerkt: 12-12-2026.</dd><dt>Feitelijke uitkomst</dt><dd>Geen contactverslag of afspraak aangeleverd; geen toezegging vastgesteld.</dd><dt>Open vragen</dt><dd>Wie is bevoegd, welke initiatieven lopen in 2027, wie coördineert Zorgstad, welke steunvoorwaarden en termijnen gelden?</dd><dt>Verantwoordelijke en termijn</dt><dd>Eddy legt de contacten; Freddy bereidt voor en levert verslagen aan. Geen termijn afgesproken.</dd></dl></article><article class="card"><h3>ELZ Herkenrode – Inez Beys</h3><dl><dt>Rol en bron</dt><dd>Regionaal netwerk en afstemming met zorg en welzijn. S02 en S03; gegevens gecontroleerd 12-12-2026.</dd><dt>Contactstatus en datums</dt><dd>Onbekend. Gespreks-/gebeurtenisdatum: niet aangeleverd. Register aangemaakt/verwerkt: 12-12-2026.</dd><dt>Feitelijke uitkomst</dt><dd>Geen contactverslag of afspraak aangeleverd; geen toezegging vastgesteld.</dd><dt>Open vragen</dt><dd>Kunnen wij aansluiten bij OLE, welke behoefte is er, loopt HALT2Diabetes lokaal, hoe kan onze werking in verwijshulpen passen?</dd><dt>Verantwoordelijke en termijn</dt><dd>Eddy legt de contacten; Freddy bereidt voor en levert verslagen aan. Geen termijn afgesproken.</dd></dl></article><article class="card"><h3>Hasselt Zorgstad</h3><dl><dt>Rol en bron</dt><dd>Mogelijk stedelijk zorgnetwerk. S01 p.173; S12 alleen zoekindex.</dd><dt>Contactstatus en datums</dt><dd>Onbekend. Gespreks-/gebeurtenisdatum: niet aangeleverd. Register aangemaakt/verwerkt: 12-12-2026.</dd><dt>Feitelijke uitkomst</dt><dd>Geen contactverslag of afspraak aangeleverd; geen toezegging vastgesteld.</dd><dt>Open vragen</dt><dd>Wie is huidige coördinator en is het netwerk actief? Welke rol kan een nieuwe groep opnemen?</dd><dt>Verantwoordelijke en termijn</dt><dd>Eddy legt de contacten; Freddy bereidt voor en levert verslagen aan. Geen termijn afgesproken.</dd></dl></article><article class="card"><h3>Gezondheidsmakers Limburg</h3><dl><dt>Rol en bron</dt><dd>Preventiemethodieken en regionale ondersteuning. S08; telefoon en antenneadres gecontroleerd 12-12-2026.</dd><dt>Contactstatus en datums</dt><dd>Onbekend. Gespreks-/gebeurtenisdatum: niet aangeleverd. Register aangemaakt/verwerkt: 12-12-2026.</dd><dt>Feitelijke uitkomst</dt><dd>Geen contactverslag of afspraak aangeleverd; geen toezegging vastgesteld.</dd><dt>Open vragen</dt><dd>Wie volgt Hasselt op, welk aanbod blijft in 2027, welke ondersteuning is mogelijk en tegen welke kosten?</dd><dt>Verantwoordelijke en termijn</dt><dd>Eddy legt de contacten; Freddy bereidt voor en levert verslagen aan. Geen termijn afgesproken.</dd></dl></article><article class="card"><h3>Team Vrijwilligersbeleid / Hasselt Helpt</h3><dl><dt>Rol en bron</dt><dd>Werving, matching en vrijwilligersadvies. S09; gegevens gecontroleerd 12-12-2026.</dd><dt>Contactstatus en datums</dt><dd>Onbekend. Gespreks-/gebeurtenisdatum: niet aangeleverd. Register aangemaakt/verwerkt: 12-12-2026.</dd><dt>Feitelijke uitkomst</dt><dd>Geen contactverslag of afspraak aangeleverd; geen toezegging vastgesteld.</dd><dt>Open vragen</dt><dd>Kan een nieuwe zelfstandige groep ondersteuning krijgen? Welke vorming, verzekering en voorwaarden moeten we uitklaren?</dd><dt>Verantwoordelijke en termijn</dt><dd>Eddy legt de contacten; Freddy bereidt voor en levert verslagen aan. Geen termijn afgesproken.</dd></dl></article><article class="card"><h3>Diabetes Liga – HALT2Diabetes-coördinatie</h3><dl><dt>Rol en bron</dt><dd>Programmavoorwaarden en afstemming preventie. S11; preventie@diabetes.be vermeld op geraadpleegde pagina.</dd><dt>Contactstatus en datums</dt><dd>Onbekend. Gespreks-/gebeurtenisdatum: niet aangeleverd. Register aangemaakt/verwerkt: 12-12-2026.</dd><dt>Feitelijke uitkomst</dt><dd>Geen contactverslag of afspraak aangeleverd; geen toezegging vastgesteld.</dd><dt>Open vragen</dt><dd>Bestaat lokale voorbereiding voor Herkenrode? Welke voorwaarden gelden voor deelname, naam en materiaalgebruik in onze toekomstige situatie?</dd><dt>Verantwoordelijke en termijn</dt><dd>Eddy legt de contacten; Freddy bereidt voor en levert verslagen aan. Geen termijn afgesproken.</dd></dl></article><article class="card"><h3>Tongeren-Borgloon / Nele Froidmont</h3><dl><dt>Rol en bron</dt><dd>Eventueel leren uit een andere regio. Startverkenning; persoonlijke contactgegevens nog niet opnieuw gecontroleerd.</dd><dt>Contactstatus en datums</dt><dd>Onbekend. Gespreks-/gebeurtenisdatum: niet aangeleverd. Register aangemaakt/verwerkt: 12-12-2026.</dd><dt>Feitelijke uitkomst</dt><dd>Geen contactverslag of afspraak aangeleverd; geen toezegging vastgesteld.</dd><dt>Open vragen</dt><dd>Is het beschreven aanbod nog actueel, welke rol hebben vrijwilligers, wat kunnen we leren zonder het programma zomaar over te nemen?</dd><dt>Verantwoordelijke en termijn</dt><dd>Eddy legt de contacten; Freddy bereidt voor en levert verslagen aan. Geen termijn afgesproken.</dd></dl></article><article class="card"><h3>Lokale uitvoerders: LDC Hogevijf, wijkwerking en zorgprofessionals</h3><dl><dt>Rol en bron</dt><dd>Mogelijke gastlocatie, bereik en professionele inhoud. S05 bevestigt Hogevijf als eerdere OLE-locatie; overige rollen in ons project nog te onderzoeken.</dd><dt>Contactstatus en datums</dt><dd>Onbekend. Gespreks-/gebeurtenisdatum: niet aangeleverd. Register aangemaakt/verwerkt: 12-12-2026.</dd><dt>Feitelijke uitkomst</dt><dd>Geen contactverslag of afspraak aangeleverd; geen toezegging vastgesteld.</dd><dt>Open vragen</dt><dd>Wie past bij de gekozen doelgroep? Welke locatie, begeleiding, capaciteit en kosten zijn haalbaar?</dd><dt>Verantwoordelijke en termijn</dt><dd>Eddy legt de contacten; Freddy bereidt voor en levert verslagen aan. Geen termijn afgesproken.</dd></dl></article></div><div id="nieuwe-contacten"><h3>Nieuwe gespreksingangen — toegevoegd 12-12-2026, ronde 2</h3><p>Onderstaande gegevens zijn uit openbare bronnen gelezen. Dit zijn geen uitgevoerde contacten.</p><article class="card" style="margin-top:12px"><h3>ZOPP Limburg</h3><p><strong>Rol:</strong> Opstart en praktische ondersteuning. <strong>Bron:</strong> S14 / S21; broncontrole 12-12-2026.</p><p>Ilgatlaan 3, 3500 Hasselt · 011 94 62 20. Contactpagina: info@zopp-limburg.be; aanbodvoettekst: limburg@zopp.be. Voorkeur nog niet vastgesteld.</p><p><strong>Status:</strong> onbekend; gespreksdatum niet aangeleverd. Verwerkt 12-12-2026. <strong>Feitelijke uitkomst:</strong> geen verslag of afspraak aangeleverd.</p><p><strong>Open vraag:</strong> Welke begeleiding en vergaderfaciliteiten passen bij onze toekomstige zelfstandige werking?</p><p><strong>Verantwoordelijke:</strong> Eddy voor contacten, Freddy voor voorbereiding. <strong>Termijn:</strong> niet afgesproken.</p></article><article class="card" style="margin-top:12px"><h3>Ine Poelmans — ZOPP</h3><p><strong>Rol:</strong> Patiëntenvertegenwoordiging in eerstelijnszones. <strong>Bron:</strong> S15; broncontrole 12-12-2026.</p><p>ine.poelmans@zopp-limburg.be. Vermeld op de geraadpleegde aanbodpagina.</p><p><strong>Status:</strong> onbekend; gespreksdatum niet aangeleverd. Verwerkt 12-12-2026. <strong>Feitelijke uitkomst:</strong> geen verslag of afspraak aangeleverd.</p><p><strong>Open vraag:</strong> Hoe bereiden wij deelname en patiënteninbreng bij ELZ Herkenrode voor?</p><p><strong>Verantwoordelijke:</strong> Eddy voor contacten, Freddy voor voorbereiding. <strong>Termijn:</strong> niet afgesproken.</p></article><article class="card" style="margin-top:12px"><h3>Lien Smets — ZOPP</h3><p><strong>Rol:</strong> Samenwerking met ziekenhuizen. <strong>Bron:</strong> S16; broncontrole 12-12-2026.</p><p>lien.smets@zopp-limburg.be. Vermeld als aanspreekpunt bij Zelfhulpvriendelijk Ziekenhuis.</p><p><strong>Status:</strong> onbekend; gespreksdatum niet aangeleverd. Verwerkt 12-12-2026. <strong>Feitelijke uitkomst:</strong> geen verslag of afspraak aangeleverd.</p><p><strong>Open vraag:</strong> Wie is voor onze toekomstige diabeteswerking het juiste aanspreekpunt bij Jessa en welke stappen zijn nodig?</p><p><strong>Verantwoordelijke:</strong> Eddy voor contacten, Freddy voor voorbereiding. <strong>Termijn:</strong> niet afgesproken.</p></article><article class="card" style="margin-top:12px"><h3>Ingrid Stas — buurtwerk Kuringen/Schimpen</h3><p><strong>Rol:</strong> Verkenning van een wijkgerichte proef. <strong>Bron:</strong> S17; broncontrole 12-12-2026.</p><p>ingrid.stas@hasselt.be · 0473 79 06 47. Stedelijke wijkkrant herfst 2026; opnieuw controleren vóór contact.</p><p><strong>Status:</strong> onbekend; gespreksdatum niet aangeleverd. Verwerkt 12-12-2026. <strong>Feitelijke uitkomst:</strong> geen verslag of afspraak aangeleverd.</p><p><strong>Open vraag:</strong> Welke buurtbehoefte kunnen vrijwilligers mee helpen invullen en wie kan een lokale proef dragen?</p><p><strong>Verantwoordelijke:</strong> Eddy voor contacten, Freddy voor voorbereiding. <strong>Termijn:</strong> niet afgesproken.</p></article><article class="card" style="margin-top:12px"><h3>Dienst Gebiedsgerichte Werking — Stad Hasselt</h3><p><strong>Rol:</strong> Wijkbudget en wijkpartners. <strong>Bron:</strong> S17; broncontrole 12-12-2026.</p><p>011 23 94 45. Volledig reglement en voorwaarden 2027 nog te verifiëren.</p><p><strong>Status:</strong> onbekend; gespreksdatum niet aangeleverd. Verwerkt 12-12-2026. <strong>Feitelijke uitkomst:</strong> geen verslag of afspraak aangeleverd.</p><p><strong>Open vraag:</strong> Past een samen met bewoners uitgewerkt voorstel binnen de regeling? Welke kosten, aanvragers en termijn gelden?</p><p><strong>Verantwoordelijke:</strong> Eddy voor contacten, Freddy voor voorbereiding. <strong>Termijn:</strong> niet afgesproken.</p></article></div></section><section id="controles"><h2>10. Broncontroles van 12 december 2026 — ronde 1 en 2</h2><p class="update-note">Nieuw 12-12-2026 · controledatum in Europe/Brussels. “Gelezen” geldt uitsluitend voor de vermelde passages. Publicatie-, beleids- en controledatums zijn afzonderlijk aangegeven. De ruwe extractie van de lokale PDF en het bronregister staan lokaal in onderzoek/2026-12-12.</p><div class="source-list"><article class="source-item" id="controle-S01"><h3>S01 · Lokale aangepaste beleidsbundel</h3><p><a href="Bundel_AMJP1_2026-2031.pdf">Open bron</a> · 136–137, 171–174, 192, 224, 291 (PDF-teller)</p><p><strong>Controle:</strong> 12-12-2026 — Lokale inhoud gecontroleerd; online geldigheid en recentste versie niet vastgesteld.</p><p><strong>Datering:</strong> Publicatiedatum niet zelfstandig vastgesteld; besluitdatum 23-06-2026 uit startdocument nog online te verifiëren. Periode: 2026–2031; aanpassing 1.</p><p><strong>Onderbouwing en beperking:</strong> AC000106: €212.369 exploitatie-uitgaven per jaar; BV0985: €180.110 in 2027. Verschillende indelingen; geen projecttoekenning.</p></article><article class="source-item" id="controle-S02"><h3>S02 · ELZ Herkenrode: organisatie en contact</h3><p><a href="https://www.eerstelijnszone.be/over-elz-herkenrode-0">Open bron</a> · Webpagina: Organisatie / Beleidsplan / Actieplan</p><p><strong>Controle:</strong> 12-12-2026 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Geen publicatiedatum op de geraadpleegde pagina vastgesteld. Periode: Huidige webinhoud; beleidsperioden apart vermeld.</p><p><strong>Onderbouwing en beperking:</strong> Inez Beys is vermeld als senior stafmedewerker. Kandidatuur voor de algemene vergadering is mogelijk; bestuur beslist. Geen deelname voor ons bevestigd.</p></article><article class="source-item" id="controle-S03"><h3>S03 · Beleidsplan ELZ Herkenrode 2027–2032</h3><p><a href="https://www.eerstelijnszone.be/sites/default/files/beleidsplan_elz_herkenrode_2027-2032.pdf">Open bron</a> · PDF 3, 22–23; inhoud gelezen via tekstweergave, online afbeelding niet beschikbaar</p><p><strong>Controle:</strong> 12-12-2026 — Relevante passages gelezen.</p><p><strong>Datering:</strong> Doelstellingenkader goedgekeurd op 24-03-2026 volgens PDF p.22; publicatiedatum niet vastgesteld. Periode: 2027–2032.</p><p><strong>Onderbouwing en beperking:</strong> PDF p.23: Verwijswijzer (OD1.1), bekendmakingsactie (OD1.3), communicatie over preventie-initiatieven (OD1.4). PDF p.3 neemt Kortessem mee sinds fusie met Hasselt.</p><p class="update-note">Aanvulling 12-12-2026, ronde 2: <a href="documenten/beleidsplan-elz-herkenrode-2027-2032.pdf">volledige PDF lokaal bewaard</a>; eerder vermelde relevante passages opnieuw gelezen. De eerste controle blijft hierboven traceerbaar.</p></article><article class="source-item" id="controle-S04"><h3>S04 · Omgevingsanalyse ELZ Herkenrode 2026</h3><p><a href="https://www.eerstelijnszone.be/sites/default/files/omgevingsanalyse_elz_herkenrode_2026.pdf">Open bron</a> · PDF 6, kwalitatieve analyse, punten 34–44</p><p><strong>Controle:</strong> 12-12-2026 — Relevante passages gelezen.</p><p><strong>Datering:</strong> Publicatiedatum niet vastgesteld. Periode: Analyse 2026; onderliggende gegevens en bevragingen hebben eigen datums.</p><p><strong>Onderbouwing en beperking:</strong> Signalen over financiële, digitale, taal- en mobiliteitsdrempels en versnipperde doorverwijzing. Dit zijn bevindingen uit bevragingen, geen diabetesprevalentie voor Hasselt.</p><p class="update-note">Aanvulling 12-12-2026, ronde 2: <a href="documenten/omgevingsanalyse-elz-herkenrode-2026.pdf">volledige PDF lokaal bewaard</a>; eerder vermelde relevante passages opnieuw gelezen. De eerste controle blijft hierboven traceerbaar.</p></article><article class="source-item" id="controle-S05"><h3>S05 · OLE Hasselt</h3><p><a href="https://www.eerstelijnszone.be/ole-hasselt">Open bron</a> · Volgende editie / Voorgaande edities</p><p><strong>Controle:</strong> 12-12-2026 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Publicatiedatum niet vermeld. Periode: Terugblik 2025–2026 en voorbereiding voorjaar 2027.</p><p><strong>Onderbouwing en beperking:</strong> Planning voorjaar 2027 in voorbereiding, geen datum. Terugblik 28-05-2026 bij LDC Hogevijf en 22-10-2026 rond mantelzorg; geen deelname van onze groep aangetoond.</p></article><article class="source-item" id="controle-S06"><h3>S06 · Verwijswijzer Herkenrode</h3><p><a href="https://www.eerstelijnszone.be/verwijswijzer-herkenrode">Open bron</a> · Webpagina: overzicht per levensdomein / ondersteunende tools</p><p><strong>Controle:</strong> 12-12-2026 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Publicatiedatum niet vermeld. Periode: Huidige webinhoud.</p><p><strong>Onderbouwing en beperking:</strong> Bestaand instrument voor professionals om passende hulp te vinden. Opname van onze toekomstige werking is een vraag, geen feit.</p></article><article class="source-item" id="controle-S07"><h3>S07 · Warm doorverwijzen – ELZ Herkenrode</h3><p><a href="https://www.eerstelijnszone.be/warm-doorverwijzen">Open bron</a> · Visie</p><p><strong>Controle:</strong> 12-12-2026 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Publicatiedatum niet vermeld. Periode: Huidige webinhoud.</p><p><strong>Onderbouwing en beperking:</strong> Bestaand kader voor afgestemd doorverwijzen door professionals. Toepassing en taakgrenzen voor onze vrijwilligers moeten nog worden besproken.</p></article><article class="source-item" id="controle-S08"><h3>S08 · Gezondheidsmakers: contact</h3><p><a href="https://gezondheidsmakers.be/contact">Open bron</a> · Antennelocaties en algemeen telefoonnummer</p><p><strong>Controle:</strong> 12-12-2026 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Publicatiedatum niet vermeld. Periode: Huidige webinhoud.</p><p><strong>Onderbouwing en beperking:</strong> Limburg: Universiteitslaan 3, Hasselt; algemeen 03 605 15 82. Geen toegewezen medewerker voor ons dossier vastgesteld; oud algemeen e-mailadres niet herbevestigd op deze pagina.</p></article><article class="source-item" id="controle-S09"><h3>S09 · Hasselt Helpt: Team Vrijwilligersbeleid</h3><p><a href="https://www.hasselthelpt.be/nl-be/hasselt/pagina/over-ons">Open bron</a> · Team Vrijwilligersbeleid / Contacteer ons</p><p><strong>Controle:</strong> 12-12-2026 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Publicatiedatum niet vermeld. Periode: Huidige webinhoud.</p><p><strong>Onderbouwing en beperking:</strong> Matching, advies, ondersteuning en gratis platform. Vrijwilligersmatcher: vrijwilligers@hasselt.be, 011 23 90 00. Geen verzekering of subsidie voor onze werking toegezegd.</p></article><article class="source-item" id="controle-S10"><h3>S10 · Bewegen Op Verwijzing stopt – projecthouder Gezond Leven</h3><p><a href="https://www.gezondleven.be/projecten/bewegen-op-verwijzing/bewegen-op-verwijzing-stopt-op-31-december-2026">Open bron</a> · Bericht over stopzetting</p><p><strong>Controle:</strong> 12-12-2026 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Publicatiedatum op deze pagina niet vastgesteld. Periode: Stop op 31-12-2026; gevolg vanaf 2027.</p><p><strong>Onderbouwing en beperking:</strong> Projecthouder meldt definitieve stop eind 2026; Leefstijl op Verwijzing start niet. Oud voorstel om hierop in 2027 aan te sluiten is achterhaald.</p></article><article class="source-item" id="controle-S11"><h3>S11 · Diabetes Liga: HALT2Diabetes</h3><p><a href="https://www.diabetes.be/nl/diabetesvoorkomen/halt2diabetes-preventie-van-diabetes-type-2-vlaanderen/wat-halt2diabetes">Open bron</a> · Actieve regio’s / projectcoördinatie</p><p><strong>Controle:</strong> 12-12-2026 — Webinhoud en volledige regiolijst gelezen.</p><p><strong>Datering:</strong> Publicatiedatum niet vermeld. Periode: Huidige webinhoud; geen waarborg voor 2027.</p><p><strong>Onderbouwing en beperking:</strong> Herkenrode staat niet in de getoonde actieve regiolijst; Zuid-Oost Limburg wel. Afwezigheid is geen bewijs dat er lokaal geen voorbereiding loopt. Coördinatie Diabetes Liga, preventie@diabetes.be.</p><p class="status-note">Aanvulling 12-12-2026, ronde 2: de algemene regiopagina gaf geen zekerheid over het aanbod in 2027. Nieuw gevonden berichten over de voedingssessies staan bij <a href="#controle-S19">S19</a> en <a href="#controle-S20">S20</a>. Gebruik de regiolijst niet als bevestiging van financiering in 2027.</p></article><article class="source-item" id="controle-S12"><h3>S12 · Hasselt Zorgstad: registratie</h3><p><a href="https://www.hasseltzorgstad.be/registratie-ambassadeur/">Open bron</a> · Geïndexeerde registratie-inhoud</p><p><strong>Controle:</strong> 12-12-2026 — Alleen zoekindex gelezen; rechtstreeks openen mislukt.</p><p><strong>Datering:</strong> Publicatiedatum niet vastgesteld. Periode: Datering en actieve opvolging onbekend.</p><p><strong>Onderbouwing en beperking:</strong> Index beschrijft registratie en netwerk; persoonlijke profielen worden publiek. Geen actuele coördinator of actieve behandeling bevestigd. Niets geregistreerd.</p></article><article class="source-item" id="controle-S13"><h3>S13 · Agenda 15 december 2026 – secundair signaal</h3><p><a href="https://burenbabbel.be/t/gemeenteraad-hasselt-dinsdag-15-december-2026/937">Open bron</a> · Aanpassing meerjarenplan 2 / subsidies 2027</p><p><strong>Controle:</strong> 12-12-2026 — Secundaire pagina gelezen; officiële agenda niet bereikbaar.</p><p><strong>Datering:</strong> 8-12-2026 volgens webpagina. Periode: Aangekondigde zitting 15-12-2026, ligt na controledatum.</p><p><strong>Onderbouwing en beperking:</strong> Signaal van mogelijke nieuwe planversie. Geen besluit, goedkeuring of nieuwe bedragen vastgesteld. Eerst officieel verifiëren bij hervatting.</p></article><article class="source-item" id="controle-S14"><h3>S14 · ZOPP Limburg — ondersteuning bij opstart en activiteiten</h3><p><a href="https://www.zopp-limburg.be/aanbod-limburg/ondersteuning">Open oorspronkelijke bron</a> · Opstart / Vormingen / Gratis vergaderlocatie</p><p><strong>Broncontrole:</strong> 12-12-2026, ronde 2 — Volledige aanbodtekst gelezen.</p><p><strong>Datering:</strong> Geen publicatiedatum vastgesteld. Periode: Geraadpleegd aanbod; beschikbaarheid voor onze groep nog te bespreken.</p><p><strong>Onderbouwing en beperking:</strong> Opstartbegeleiding, kosteloze vormingen en gratis ruimten (35 en 8 personen) voor Limburgse patiëntenverenigingen/zelfhulpgroepen. Geen reservatie of begeleiding voor ons bevestigd.</p></article><article class="source-item" id="controle-S15"><h3>S15 · ZOPP Limburg — patiëntenvertegenwoordiging in de eerste lijn</h3><p><a href="https://www.zopp-limburg.be/aanbod-limburg/eerste-lijn">Open oorspronkelijke bron</a> · Ondersteuning / contactpersoon</p><p><strong>Broncontrole:</strong> 12-12-2026, ronde 2 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Geen publicatiedatum vastgesteld. Periode: Geraadpleegd aanbod.</p><p><strong>Onderbouwing en beperking:</strong> Coaching en voorbereiding van patiëntenvertegenwoordigers. Ine Poelmans en ine.poelmans@zopp-limburg.be vermeld; geen mandaat voor onze werking bevestigd.</p></article><article class="source-item" id="controle-S16"><h3>S16 · ZOPP — Zelfhulpvriendelijk Ziekenhuis</h3><p><a href="https://www.zopp.be/aanbod-limburg/zelfhulpvriendelijk-ziekenhuis">Open oorspronkelijke bron</a> · Ziekenhuizen / rol van ZOPP / Interesse</p><p><strong>Broncontrole:</strong> 12-12-2026, ronde 2 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Geen publicatiedatum vastgesteld. Periode: Geraadpleegde webinhoud; geen afzonderlijk gedateerd Jessa-akkoord gelezen.</p><p><strong>Onderbouwing en beperking:</strong> Jessa staat in de lijst. ZOPP begeleidt samenwerking van verenigingen en ziekenhuizen; contact Lien Smets, lien.smets@zopp-limburg.be. Onze toekomstige deelname is niet bevestigd.</p></article><article class="source-item" id="controle-S17"><h3>S17 · Stad Hasselt — wijkkrant Kuringen, herfst 2026</h3><p><a href="https://embed-rech-01.dialog.cm/stadhasselt/docs/wijkkrant_kuringen_-_editie_herfst_2026">Open oorspronkelijke bron</a> · Gedrukte p.3–4 en 15, gelezen in online tekstweergave</p><p><strong>Broncontrole:</strong> 12-12-2026, ronde 2 — Stedelijke publicatie op extern publicatieplatform gelezen; onderliggend reglement niet bereikbaar.</p><p><strong>Datering:</strong> Editie herfst 2026; exacte publicatiedag onbekend. Periode: Herfst 2026; niet vanzelf geldig voor aanvragen in 2027.</p><p><strong>Onderbouwing en beperking:</strong> Wijkpunt Kuringen en Ingrid Stas; wijkprojecten tot €5.000 met bewonerssteun. Dienst Gebiedsgerichte Werking: 011 23 94 45. Dit is een buurtregeling, geen algemene werkingssubsidie voor ons.</p></article><article class="source-item" id="controle-S18"><h3>S18 · Gemeente-Stadsmonitor — Stadsscan Zorg en Gezondheid</h3><p><a href="https://data.gemeente-stadsmonitor.vlaanderen.be/rapporten/stadsscan/stadsscan_H06_zorg.pdf">Open oorspronkelijke bron</a> · PDF p.3 en 5 (versie/fusies), 25–26 (definitie, beperkingen, tabel)</p><p><strong>Broncontrole:</strong> 12-12-2026, ronde 2 — Gedownload; relevante pagina’s volledig gelezen; p.25–26 visueel gecontroleerd.</p><p><strong>Datering:</strong> Laatste update september 2026 volgens colofon p.3; dat is geen datum van de meting. Periode: Indicatorjaar 2024; documentupdate september 2026.</p><p><strong>Onderbouwing en beperking:</strong> Hasselt 8,1%, Vlaanderen 7,6% in 2024. Administratieve indicator via medicatie/zorgregistratie; geen telling van alle diabetesgevallen, geen type-2-cijfer. Fusieaanduiding op p.5. Toelichting geeft +1,5 procentpunt, afgeronde tabel 2022–2024 geeft +1,6; geen trendcijfer overgenomen.</p><p><a href="documenten/stadsscan-zorg-gedownload-2026-12-12.pdf">Open lokaal bewaard document</a> · gedownload 12-12-2026; herkomst en hash in het downloadregister.</p></article><article class="source-item" id="controle-S19"><h3>S19 · ELZ Zuid-Oost Limburg — stop voedingsaanbod binnen HALT2Diabetes</h3><p><a href="https://www.eerstelijnszone.be/stopzetting-bov-halt2diabetes-31-december-2026">Open oorspronkelijke bron</a> · Onderdeel Halt2Diabetes</p><p><strong>Broncontrole:</strong> 12-12-2026, ronde 2 — Volledige berichttekst gelezen; geen nieuwe algemene mededeling van projecthouder gevonden.</p><p><strong>Datering:</strong> 3 december 2026 volgens webpagina. Periode: Stop Vlaamse financiering nieuwe reeksen vanaf 01-01-2027; lopende reeksen apart.</p><p><strong>Onderbouwing en beperking:</strong> Nieuwe voedingsreeksen vanaf 2027 niet meer via Diabetes Liga gefinancierd; lopende reeksen kunnen doorgaan. Kop noemt brede stop, maar tekst gaat specifiek over voedingssessies. Niet gelijkstellen met einde van alle preventie of van de lokale afdeling eind 2027.</p></article><article class="source-item" id="controle-S20"><h3>S20 · ELZ Noord-Limburg — lokaal voedingsaanbod in 2027</h3><p><a href="https://www.eerstelijnszone.be/gratis-voedingssessies-noord-limburg">Open oorspronkelijke bron</a> · Laatste kans / groepsaanbod 2027</p><p><strong>Broncontrole:</strong> 12-12-2026, ronde 2 — Webinhoud gelezen.</p><p><strong>Datering:</strong> Geen publicatiedatum op de pagina vastgesteld. Periode: Aangekondigde lokale reeksen 2027.</p><p><strong>Onderbouwing en beperking:</strong> Noord-Limburg meldt lokale voortzetting van geplande sessies in 2027 ondanks einde Vlaams aanbod. Geen bewijs voor eenzelfde aanbod, financiering of openstelling in Hasselt.</p></article><article class="source-item" id="controle-S21"><h3>S21 · ZOPP Limburg — contact en verschillende mailvermeldingen</h3><p><a href="https://www.zopp-limburg.be/contact">Open oorspronkelijke bron</a> · Contact Limburg; vergelijking met voettekst aanbodpagina’s S14–S16</p><p><strong>Broncontrole:</strong> 12-12-2026, ronde 2 — Contactpagina en aanbodvoetteksten gelezen.</p><p><strong>Datering:</strong> Geen publicatiedatum vastgesteld. Periode: Geraadpleegde webinhoud.</p><p><strong>Onderbouwing en beperking:</strong> Ilgatlaan 3, 3500 Hasselt; 011 94 62 20. Contactpagina noemt info@zopp-limburg.be; aanbodpagina’s limburg@zopp.be. Beide vermeld, voorkeur niet vastgesteld.</p></article></div><div class="warning"><h3>Mislukte controles: geen actuele bevestiging</h3><p>Pogingen op 12-12-2026 gaven een technische toegankelijkheidsfout. Er is geen aanmeldscherm of itsme-vraag gezien. Dit bewijst niet dat de pagina’s offline zijn voor gewone bezoekers.</p><ul><li><a href="https://www.hasselt.be/nl/dienst-gezondheid">https://www.hasselt.be/nl/dienst-gezondheid</a>: Stadscontact en telefoon niet herbevestigd.</li><li><a href="https://www.hasselt.be/nl/bestuursakkoord-en-meerjarenplan">https://www.hasselt.be/nl/bestuursakkoord-en-meerjarenplan</a>: Recentste planversie niet vastgesteld.</li><li><a href="https://www.hasselt.be/sites/hasselt/files/2026-06/121_amjp_stad.pdf">https://www.hasselt.be/sites/hasselt/files/2026-06/121_amjp_stad.pdf</a>: Besluit 23-06-2026 niet opnieuw gelezen.</li><li><a href="https://www.hasselt.be/sites/hasselt/files/2025-12/260_mjp_stad.pdf">https://www.hasselt.be/sites/hasselt/files/2025-12/260_mjp_stad.pdf</a>: Oorspronkelijke bedragen en goedkeuringsdatum niet opnieuw gecontroleerd.</li><li><a href="https://www.hasseltzorgstad.be/registratie-organisatie">https://www.hasseltzorgstad.be/registratie-organisatie</a>: Oude registratielink niet bevestigd.</li><li><a href="https://besluitvorming.hasselt.be/zittingen/25.1015.0578.3981/agenda">https://besluitvorming.hasselt.be/zittingen/25.1015.0578.3981/agenda</a>: Officiële agenda achter secundair signaal niet gelezen.</li></ul><p><strong>Nieuwe pogingen 12-12-2026, ronde 2:</strong> stedelijke contact-, plan- en wijkbudgetpagina en hogevijf.be blijven niet leesbaar via de webtool. Een alternatieve HTTPS-controle geeft een certificaatvalidatiefout. De precieze oorzaak is niet vastgesteld; het is geen waargenomen inwonerslogin. Voor wijkwerking is de stedelijke wijkkrant op het externe publicatieplatform wel gelezen.</p></div></section><section id="wijzigingslog"><h2>Zichtbare wijzigingsgeschiedenis</h2><div class="card"><p><strong>13-12-2026 · versie 1.4:</strong> openbaar delen via apart GitHub-repository en GitHub Pages voorbereid op opdracht van Freddy. Relatieve documentlinks behouden; README en publicatienotitie toegevoegd. De broncontroledatums blijven ongewijzigd. Geen personen of organisaties benaderd.</p><p><strong>12-12-2026 · versie 1.3:</strong> nieuwe zoekronde uitgevoerd: ZOPP-ondersteuning en ziekenhuisroute, concrete wijkwerking en wijkbudget, officiële diabetesindicator en nieuwe informatie over voedingssessies in 2027. Acht bronfiches en vijf gespreksingangen toegevoegd. Drie PDF’s gedownload en relatief gekoppeld. Bron- en downloadregister bijgewerkt. <a href="historiek/index-2026-12-12-voor-v1.3.html">Werkversie vóór deze ronde</a>.</p><p><strong>12-12-2026 · versie 1.2:</strong> herkenbare aanvulling bovenaan toegevoegd voor Eddy, die volgens Freddy het oorspronkelijke overzicht al ontving (datum van doorgeven niet meegedeeld). Vijf nieuwe of gewijzigde punten samengevat met nut voor de gesprekken en links naar broncontroles. Geen nieuwe externe broncontrole in deze bewerking.</p><p><strong>12-12-2026 · versie 1.1:</strong> eerste gerichte broncontrole; nieuwe beoordeling, onderzoeksplan, ELZ/OLE-bevindingen, proefvoorstellen, contactregister en bronregister. Stop Bewegen Op Verwijzing verwerkt op beide relevante plaatsen. Beleidsbedragen en niet bevestigde contacten gekwalificeerd; formulering over organisatieovergang en materiaalrechten verduidelijkt. Dubbel geneste bronlinks hersteld; inhoudsnavigatie en gsmleesbaarheid aangevuld.</p><p><strong>12-12-2026 · startovername, nog zonder inhoudelijke versie:</strong> bestaande HTML en PDF byte-identiek gekopieerd; geen actuele inhoudelijke controle. De kopieerdatum was geen broncontroledatum.</p><p><a href="historiek/index-2026-12-12-voor-v1.1.html">Vorige werkversie vóór deze herwerking</a> · <a href="bronnen/oorspronkelijk-2026-12-12/index.html">Ongewijzigd oorspronkelijk HTML-bestand</a> · <a href="WIJZIGINGEN.md">Doorlopend wijzigingslogboek</a></p><p>Het oorspronkelijke bronarchief en HERKOMST.json blijven ongewijzigd. Geen publicatie, contacten of automatische monitoring uitgevoerd.</p></div></section></main>
+<script>
+    var printState = [];
+    function toggleAll(open) {
+      document.querySelectorAll('details').forEach(function (item) {
+        item.open = open;
+      });
+    }
+    window.addEventListener('beforeprint', function () {
+      printState = Array.from(document.querySelectorAll('details')).map(function (item) { return item.open; });
+      toggleAll(true);
+    });
+    window.addEventListener('afterprint', function () {
+      document.querySelectorAll('details').forEach(function (item, index) {
+        item.open = Boolean(printState[index]);
+      });
+    });
+  </script>
+<button aria-label="Ga terug naar boven" class="floating-back" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" type="button">
+    ↑ Naar boven
+  </button>
+</body>
+</html>

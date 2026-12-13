@@ -1,0 +1,7 @@
+# Lokale werkinstructies en tijdelijke controles, geen leesdocumenten.
+AGENTS.md
+PROJECTSTART.md
+STARTPROMPT.md
+onderzoek/publicatiecontrole/
+__pycache__/
+*.pyc

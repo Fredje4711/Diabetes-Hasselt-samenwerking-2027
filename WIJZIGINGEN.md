@@ -1,0 +1,45 @@
+# Wijzigingslogboek
+
+## 12 december 2026 — inrichting en overdracht
+- Nieuwe zelfstandige projectmap ingericht.
+- Bestaande HTML en bijbehorende PDF byte-identiek overgenomen; ongewijzigde originelen bewaard.
+- Doel, onderzoekswerkwijze en dateringsafspraken vastgelegd.
+- Nog geen inhoudelijke actualisering of actuele broncontrole uitgevoerd.
+
+## 12 december 2026 — versie 1.1, eerste gerichte onderzoeksronde
+- Werkmap en vier startbestanden gelezen; bestaande zeven HTML-hoofdstukken behouden.
+- Voorafgaande werkversie bewaard in `historiek/index-2026-12-12-voor-v1.1.html`; oorspronkelijk bronarchief en HERKOMST.json niet gewijzigd.
+- Lokale beleidsbundel: PDF-pagina’s 1–2, 136–137, 171–174, 192, 224 en 291 gelezen; financiële tabellen p.174 en 291 ook visueel gecontroleerd. Uittreksel en beelden lokaal bewaard.
+- Nieuwe inhoud: beoordeling, gericht onderzoeksplan, ELZ-beleidsplan 2027–2032, omgevingsanalyse 2026, OLE Hasselt voorjaar 2027 (datum nog onbekend), verwijshulpen, vrijwilligersdienst, drie proefvoorstellen en vervolgstappen.
+- Bewegen Op Verwijzing gecorrigeerd: projecthouder meldt stop op 31-12-2026 en geen start van Leefstijl op Verwijzing. Oorspronkelijk toekomstvoorstel vervangen; eerdere tekst traceerbaar in vorige versie.
+- HALT2Diabetes niet als Hasselts initiatief bevestigd; Herkenrode ontbreekt in gepubliceerde actieve regiolijst. Organisatieovergang en naam-/materiaalrechten als open vragen geformuleerd.
+- Aangepaste financiële cijfers lokaal herbevestigd; oorspronkelijke cijfers/verschillen niet opnieuw geverifieerd. Reikwijdte sportbudget verduidelijkt. Recentste stedelijke planversie niet vastgesteld.
+- Contactkaarten per controle gemarkeerd; register gestart met status onbekend, geen verzonnen gespreksdatum of termijn.
+- 13 bronfiches met URL, vindplaats, controledatum, datering, onderbouwing en beperkingen; machineleesbaar register in `onderzoek/2026-12-12/broncontroles.json`.
+- Rechtstreekse stads- en Zorgstad-controles deels technisch mislukt; geen login/itsme-scherm gezien. Zorgstad alleen gedeeltelijk via zoekindex. Secundair agendabericht over 15-12-2026 als onbevestigd vervolgsignaal vastgelegd, niet als besluit.
+- Versie/datum bovenaan, zichtbare geschiedenis en inhoudsnavigatie toegevoegd; dubbel geneste bronankers hersteld.
+- Niets gepubliceerd, niemand benaderd, geen automatisering ingesteld.
+- Verificatie: interne ankers/lokale links geldig, oorspronkelijke archief- en PDF-hashes ongewijzigd. Visuele HTML-controle kon niet worden voltooid door mislukte browserstart; beperking vastgelegd in onderzoeksnotitie.
+
+## 12 december 2026 — versie 1.2, herkenbare aanvulling voor Eddy
+- Bovenaan een gedateerd blok “Extra voor Eddy” toegevoegd: ELZ-plan 2027–2032, OLE Hasselt, verwijshulpen, vrijwilligerssteun en correctie Bewegen Op Verwijzing, telkens met gesprekstoepassing en bronverwijzing.
+- Freddy meldt dat Eddy het oorspronkelijke HTML-overzicht al ontving; gebeurtenisdatum niet meegedeeld, verwerkt op 12-12-2026.
+- Bestaande onderzoeksbevindingen van 12-12-2026 verduidelijkt; geen nieuwe broncontrole voorgesteld als uitgevoerd. Eerdere inhoud en geschiedenis behouden.
+
+## 12 december 2026 — versie 1.3, tweede gerichte zoekronde Hasselt
+- Nieuwe internetzoekactie uitgevoerd op uitdrukkelijk verzoek; nieuw gevonden materiaal onderscheiden van nieuw gepubliceerde ontwikkelingen.
+- Gedateerde aanvulling bovenaan: ZOPP opstartsteun en ruimten, patiëntenvertegenwoordiging, route naar Jessa via Zelfhulpvriendelijk Ziekenhuis, wijkwerking Kuringen en wijkbudget als te toetsen mogelijkheid.
+- Officiële Stadsscan Zorg en Gezondheid (update september 2026): indicatorjaar 2024, Hasselt 8,1% versus Vlaanderen 7,6%; definitie en beperkingen toegevoegd. Geen trend afgeleid wegens registratie-effecten en verschil tussen afgeronde tabel en toelichtende stijging.
+- ELZ Zuid-Oost Limburg, bericht 03-12-2026: voedingsreeksen die starten in 2027 niet meer via Diabetes Liga gefinancierd; lopende reeksen apart. Lokale voortzetting Noord-Limburg als nuance, niet als Hasselts aanbod.
+- Acht nieuwe bronfiches S14–S21, vijf gespreksingangen met status onbekend; geen contactdatums of toezeggingen verzonnen.
+- Drie volledige PDF’s gedownload naar documenten/: beleidsplan ELZ 2027–2032, omgevingsanalyse 2026 en Stadsscan Zorg en Gezondheid. Lokale links, herkomst, downloadmoment (datum), bestandsgrootte en SHA-256 vastgelegd in downloads-ronde2.json. Relevante ELZ-pagina’s opnieuw gelezen; Stadsscan p.25–26 visueel gecontroleerd.
+- Voorafgaande versie bewaard als historiek/index-2026-12-12-voor-v1.3.html. Oudere inhoud/broncontroles behouden, aanvullingen herkenbaar gedateerd.
+- Rechtstreekse stadspagina’s blijven technisch niet bereikbaar; alternatieve HTTPS-poging geeft certificaatvalidatiefout. Geen certificaatcontrole uitgeschakeld of authenticatie gebruikt. Volledig wijkbudgetreglement/voorwaarden 2027 nog open.
+- Niets gepubliceerd, niemand benaderd, geen aanvraag of registratie gedaan.
+- Controle na opslaan: interne HTML-ankers en lokale koppelingen geldig; downloadhashes gecontroleerd; oorspronkelijke bronarchief- en PDF-hashes ongewijzigd.
+
+## 13 december 2026 — versie 1.4, openbare publicatie
+- Freddy geeft opdracht voor een apart openbaar GitHub-repository en een centraal HTML-webadres met gekoppelde documenten.
+- Publicatie-inrichting, README, publicatienotitie en .nojekyll toegevoegd. Relatieve documentkoppelingen behouden; lokale werkinstructies uitgesloten van Git.
+- Laatste inhoudelijke broncontroles blijven 12-12-2026; publicatiedatum daarvan onderscheiden.
+- Geen contacten gelegd of berichten verzonden. Publicatiecontrole volgt na activering.

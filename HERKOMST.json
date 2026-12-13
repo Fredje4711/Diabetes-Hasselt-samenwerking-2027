@@ -1,0 +1,22 @@
+{
+  "project": "Diabetes Hasselt — samenwerking en toekomst 2027",
+  "overgenomen_op": "2026-12-12",
+  "tijdzone": "Europe/Brussels",
+  "inhoud_actueel_gecontroleerd": false,
+  "files": [
+    {
+      "bron": "C:\\Users\\fredd\\Downloads\\HASSELT\\index.html",
+      "werkbestand": "index.html",
+      "oorspronkelijk": "bronnen\\oorspronkelijk-2026-12-12\\index.html",
+      "bytes": 39709,
+      "sha256": "ad13b43f0c307005599ed01e851edc2b3decdb5f9130476967208cc950c25377"
+    },
+    {
+      "bron": "C:\\Users\\fredd\\Downloads\\HASSELT\\Bundel_AMJP1_2026-2031.pdf",
+      "werkbestand": "Bundel_AMJP1_2026-2031.pdf",
+      "oorspronkelijk": "bronnen\\oorspronkelijk-2026-12-12\\Bundel_AMJP1_2026-2031.pdf",
+      "bytes": 58983642,
+      "sha256": "0de30bfda806f8207558e7bef2829b8c08eaad033b5fad6b7756edd28e5e2afb"
+    }
+  ]
+}
