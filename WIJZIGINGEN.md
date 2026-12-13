@@ -44,3 +44,10 @@
 - Laatste inhoudelijke broncontroles blijven 12-12-2026; publicatiedatum daarvan onderscheiden.
 - Geen contacten gelegd of berichten verzonden. Publicatiecontrole volgt na activering.
 - Publicatie afgerond: openbaar repository en GitHub Pages actief; hoofdadres en negen lokale bestandspaden geven HTTP 200. Vier actuele PDF’s als PDF aangeboden. Chrome-desktop/gsm en uitklappen gecontroleerd; oorspronkelijke bronhashes ook in Git identiek. Zie PUBLICATIE.md.
+
+## 13 december 2026 — versie 1.5, herstel algemene leesversie
+- Op verzoek de oorspronkelijke zeven hoofdstukken en algemene toon als uitgangspunt hersteld. Geen geadresseerden, persoonlijke namen of herhaling van de organisatieplannen in de actuele leesversie.
+- Extra hoofdstukken over projectaanpak, persoonlijke taakverdeling en contactopvolging uit de leesversie gehaald; de vorige volledige versie bewaard in historiek/index-2026-12-13-voor-v1.5.html. Oudere geschiedenis niet overschreven.
+- Gedateerde updates bij het passende onderwerp geplaatst. Bovenaan alleen een korte inhouds-/updatelijst; bewijsdetails dichtgeklapt bij de bronnen.
+- Alle vier actuele PDF’s blijven gekoppeld; inhoudelijke correcties en broncontrolebeperkingen behouden. Broncontroledatum blijft 12-12-2026.
+- README en actuele publicatienotitie neutraal geformuleerd. Geen nieuwe broncontrole of contact uitgevoerd.

@@ -1,6 +1,6 @@
 # Publicatie van het Hasselt-dossier
 
-Opdracht tot openbaar publiceren gegeven door Freddy in dit gesprek op 13 december 2026.
+Opdracht tot openbaar publiceren gegeven op 13 december 2026.
 
 - Repository: https://github.com/Fredje4711/Diabetes-Hasselt-samenwerking-2027
 - Centrale webpagina: https://fredje4711.github.io/Diabetes-Hasselt-samenwerking-2027/
@@ -22,3 +22,6 @@ Publicatiestatus en bereikbaarheid worden na het instellen gecontroleerd. De uit
 - Externe bronwebsites zijn bij deze publicatie niet opnieuw inhoudelijk geverifieerd; bekende beperkingen blijven in het dossier staan.
 
 De volledige publicatiecontrole en schermafbeeldingen staan lokaal in `onderzoek/publicatiecontrole/` en zijn uitgesloten van Git.
+
+## Aanpassing versie 1.5 — 13 december 2026
+De centrale HTML is een algemeen werkdocument met de oorspronkelijke zeven hoofdstukken, gedateerde aanvullingen en documentlinks. Persoonlijke projecttoelichtingen en geadresseerden zijn uit de actuele leesversie en README verwijderd. Eerdere versies blijven gearchiveerd. Het webadres blijft hetzelfde.
