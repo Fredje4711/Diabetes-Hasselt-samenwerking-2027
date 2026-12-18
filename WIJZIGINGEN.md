@@ -52,3 +52,18 @@
 - Alle vier actuele PDF’s blijven gekoppeld; inhoudelijke correcties en broncontrolebeperkingen behouden. Broncontroledatum blijft 12-12-2026.
 - README en actuele publicatienotitie neutraal geformuleerd. Geen nieuwe broncontrole of contact uitgevoerd.
 - Zichtbare tijdzonevermelding verwijderd; versie en datums blijven staan. Tijdzone blijft alleen interne dateringsconventie.
+
+## 18 december 2026 — versie 1.6, lokale cijfers en zorgcontext
+- Op verzoek de strategische aanvulling uitsluitend in het samenwerkingsproject verwerkt, als apart uitklapbaar deel bij Stad Hasselt; zeven hoofdstukken behouden.
+- Nieuwsbrief, brondefinitie en ELZ-kader onderzocht; gerichte broncontroles S22–S23 toegevoegd met grenzen van de controle.
+- Historische kaartwens en gemeentegrenzen onderzocht; ongewogen gemiddelden van de bestaande 41 detailrijen rekenkundig bevestigd. Geen nieuwe IMA-export gevalideerd.
+- Uitvoeringsanalyse bewaard in onderzoek/2026-12-18; vorige HTML bewaard in historiek/index-2026-12-18-voor-v1.6.html.
+- Diabetes in cijfers en de online kaarten niet aangepast; geen contact, commit, push of publicatie uitgevoerd.
+- HTML-structuur, unieke ankers, interne links en lokale documentlinks gecontroleerd.
+
+## 18 december 2026 — versie 1.7, apart onderdeel lokale cijfers en zorgcontext
+- Eigen pagina toegevoegd met wederzijdse navigatie, zonder de oorspronkelijke zeven hoofdstukken te vervangen.
+- Vijf ELZ-gemeentewaarden 2024, Hasselt 2014 en officiële Limburg-/Belgiëcijfers overgenomen uit de op 18-12-2026 gevalideerde IMA-exports. Geen eigen ELZ-gemiddelde berekend.
+- Begrijpelijke duiding, bron- en gebiedsvermelding, drie mogelijke bijdragen, gesprekspunten en een voorbereidingsvolgorde toegevoegd. Nog te onderzoeken zorgindicatoren onderscheiden van gecontroleerde cijfers; voorstellen blijven onbevestigd.
+- Oude onderzoeksfase bij S22–S23 bijgewerkt met vervolgcontrole S24; historische notities en vorige werkversie behouden. Diabetes in cijfers is inmiddels afzonderlijk gepubliceerd.
+- Geen contacten gelegd of berichten verzonden. Publicatiecontrole wordt afzonderlijk vastgelegd.

@@ -1,0 +1,25 @@
+{
+  "checked_on": "2026-12-18",
+  "sources": [
+    {
+      "id": "S22",
+      "urls": [
+        "https://www.eerstelijnszone.be/nieuws-van-onze-partners",
+        "https://metadata.ima-aim.be/nl/app/Atlas/stat_002_001_At"
+      ],
+      "status": "Webinhoud en aangeleverde nieuwsbrief gelezen; geen nieuwe Atlas-export gevalideerd"
+    },
+    {
+      "id": "S23",
+      "url": "https://www.eerstelijnszone.be/over-elz-herkenrode-0",
+      "status": "Webinhoud opnieuw gelezen; oude PDF-controle blijft gedateerd 12-12-2026"
+    }
+  ],
+  "validation": {
+    "historical_rows": 41,
+    "mean_2014": 50.31707317073171,
+    "mean_2024": 82.82926829268293,
+    "scope": "Rekenkundige controle op bestaande tabel, geen numerieke herbevestiging uit actuele IMA-export"
+  },
+  "implementation": "Alleen samenwerkingsdossier lokaal aangepast; Diabetes in cijfers en online kaarten ongewijzigd"
+}

@@ -1,0 +1,40 @@
+{
+  "checked_on": "2026-12-18",
+  "version": "1.7",
+  "supersedes_status_in": "broncontroles.json (eerste fase, behouden als historie)",
+  "source_validation_sha256": "ebdc256176d602c07713d8f510db1c11b4ba30b33f2b2a0e423c1c4d7e46dd10",
+  "source_urls": [
+    "https://atlas.ima-aim.be/viewer/?rw=1&lang=nl",
+    "https://metadata.ima-aim.be/nl/app/Atlas/stat_002_001_At",
+    "https://atlas.ima-aim.be/mosaic/nl-nl/ima-atlas/doelgroepenzorg/diabetes"
+  ],
+  "unit": "aantal per 1.000 rechthebbenden",
+  "geography": "IMA Gemeente (huidige indeling, fusies 2025); Provincie",
+  "municipalities_2024": {
+    "Alken": 81,
+    "Diepenbeek": 85,
+    "Hasselt": 81,
+    "Herk-de-Stad": 77,
+    "Zonhoven": 75
+  },
+  "hasselt_2014": 48,
+  "province_limburg_2024": 84,
+  "belgium_2024": 82,
+  "source_exports": [
+    {
+      "file": "Prevalentie diabetes - Gemeenten (1).xlsx",
+      "sha256": "d5d5de91ed81732f0234bdc409a1ae10120d02a842a47647d126186d723e445c"
+    },
+    {
+      "file": "Prevalentie diabetes - Provincies [12].xlsx",
+      "sha256": "daa1af12640b1921485e53f95585097c7968fd3711c994942c8e46c29a9e6314"
+    },
+    {
+      "file": "Diabetesprevalentie in België naar leeftijd.xlsx",
+      "sha256": "ba45b660339aa053a566daed1b9fa42d6761e9d0cf802b5eb17ff6ed86313f0f"
+    }
+  ],
+  "cijfers_publication_commit": "b157124f75e2eefe9da2eff2d2483e51510260c4",
+  "implementation": "Aparte samenwerkingspagina, gekoppeld vanuit hoofdoverzicht; aanvullende zorgindicatoren nog te onderzoeken; aparte online kaart niet opnieuw gecontroleerd",
+  "contact_actions": false
+}
