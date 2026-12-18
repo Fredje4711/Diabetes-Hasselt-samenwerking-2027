@@ -25,3 +25,10 @@ De volledige publicatiecontrole en schermafbeeldingen staan lokaal in `onderzoek
 
 ## Aanpassing versie 1.5 — 13 december 2026
 De centrale HTML is een algemeen werkdocument met de oorspronkelijke zeven hoofdstukken, gedateerde aanvullingen en documentlinks. Persoonlijke projecttoelichtingen en geadresseerden zijn uit de actuele leesversie en README verwijderd. Eerdere versies blijven gearchiveerd. Het webadres blijft hetzelfde.
+
+## Aanpassing versie 1.7 — 18 december 2026
+
+- Apart onderdeel: `lokale-cijfers-en-zorgcontext.html`, bereikbaar vanuit het hoofdoverzicht, met teruglink en link naar Diabetes in cijfers.
+- Diabetescijfers: meetjaar 2024; IMA-exports gecontroleerd op 18-12-2026. Eerdere broncontroles bij hun eigen datum behouden. Aanvullende zorgindicatoren blijven te onderzoeken.
+- Lokale controle: 96 interne en lokale koppelingen geldig, unieke ankers, vijf gemeentewaarden en Hasseltse begin-/eindwaarde gecontroleerd; Chrome-desktop en gsmweergave (400 px) visueel bekeken.
+- Publicatie via de bestaande Pages-bron main / hoofdmap. Publicatiebewijs wordt lokaal onder onderzoek/publicatiecontrole bewaard.
