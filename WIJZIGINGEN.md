@@ -67,3 +67,13 @@
 - Begrijpelijke duiding, bron- en gebiedsvermelding, drie mogelijke bijdragen, gesprekspunten en een voorbereidingsvolgorde toegevoegd. Nog te onderzoeken zorgindicatoren onderscheiden van gecontroleerde cijfers; voorstellen blijven onbevestigd.
 - Oude onderzoeksfase bij S22–S23 bijgewerkt met vervolgcontrole S24; historische notities en vorige werkversie behouden. Diabetes in cijfers is inmiddels afzonderlijk gepubliceerd.
 - Geen contacten gelegd of berichten verzonden. Publicatiecontrole wordt afzonderlijk vastgelegd.
+
+## 18 december 2026 — versie 1.8, korte onderbouwing voor samenwerking
+- Apart kort overzicht waarom-samenwerken.html gemaakt met drie kernbevindingen, behoefte, voorgestelde bijdrage en concreet samenwerkingsvoorstel; bereikbaar vanuit beide bestaande pagina’s.
+- Bestaande gevalideerde IMA-cijfers hergebruikt; geen nieuwe jaargang of eigen patiëntenaantallen berekend. Evolutie per 1.000 in gewone taal; vergelijking Limburg en België behouden.
+- Omgevingsanalyse PDF p.5–6 en beleidsplan PDF p.23 opnieuw gelezen op 18-12-2026. Netwerkbevraging duidelijk onderscheiden van inwoners-/diabetescijfers; geen bewezen effect of onmisbaarheid geclaimd.
+- Mobiele opmaak, afdrukstijl en knop afdrukken/opslaan als PDF toegevoegd. Eerdere leesversies byte-identiek gearchiveerd.
+- Mogelijke bijdrage blijft voorstel. Geen contacten gelegd of berichten verzonden.
+- Verduidelijking op verzoek: “verzekerde mensen” vervangen door “mensen uit deze groep”; bij het eerste cijfer gewone uitleg over recht op terugbetaling via een Belgisch ziekenfonds. Officiële IMA-term behouden bij de bronnen. Cijfers ongewijzigd. Korte weergave blijft lokaal in afwachting van publicatiebevestiging.
+- Aanvulling op verzoek: opvallend startblok direct onder de hoofdtitel, vóór updates en hoofdstukken, met primaire knop “Lees de korte samenvatting” en tweede ingang naar het volledige dossier.
+- Expliciet akkoord voor GitHub-publicatie ontvangen; korte samenvatting met prominente startknop wordt via de bestaande Pages-bron gepubliceerd.

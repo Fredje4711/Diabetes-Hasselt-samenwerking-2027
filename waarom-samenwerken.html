@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Korte onderbouwing voor samenwerking rond diabetes in Hasselt: lokale cijfers, zorgdrempels en de voorgestelde bijdrage van een diabeteswerking."><title>Waarom samenwerken rond diabetes? — Hasselt</title><style>
+    :root {
+      --blue: #087da9;
+      --blue-dark: #07516d;
+      --blue-light: #eaf7fc;
+      --green: #147656;
+      --green-light: #eaf7f1;
+      --orange: #9a5a00;
+      --orange-light: #fff5df;
+      --red: #9b3838;
+      --red-light: #fff0ef;
+      --text: #17212b;
+      --muted: #53616d;
+      --line: #d5e1e7;
+      --page: #f3f7f9;
+      --white: #fff;
+      --radius: 16px;
+      --shadow: 0 10px 26px rgba(16, 65, 87, .08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--page);
+      font-family: Aptos, "Segoe UI", Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.58;
+    }
+    a { color: #056b98; text-underline-offset: 3px; }
+    a:hover, a:focus { color: #033f5b; }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 4px solid rgba(35, 169, 228, .30);
+      outline-offset: 3px;
+    }
+
+    .hero {
+      padding:5px 20px 5px;
+      color: white;
+      background:
+        radial-gradient(circle at 88% 20%, rgba(255,255,255,.18), transparent 24rem),
+        linear-gradient(135deg, #07516d 0%, #087da9 58%, #23a9e4 100%);
+    }
+    .hero-inner, .page, .toolbar-inner { max-width: 1080px; margin: 0 auto; }
+	.hero-inner {
+  text-align: center;
+}
+
+.hero-inner h1,
+.hero-inner .hero-text {
+  margin-left: auto;
+  margin-right: auto;
+}
+    .eyebrow {
+      margin: 0 0 7px;
+      font-size: .84rem;
+      font-weight: 800;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 900px;
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.15rem);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+    }
+    .hero-text { max-width: 840px; margin: 15px 0 0; font-size: 1.08rem; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .pill {
+      padding: 6px 11px;
+      border: 1px solid rgba(255,255,255,.38);
+      border-radius: 999px;
+      background: rgba(255,255,255,.12);
+      font-size: .86rem;
+      font-weight: 750;
+    }
+
+    .toolbar {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(9px);
+    }
+    .toolbar-inner {
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .toolbar strong { color: var(--blue-dark); font-size: .91rem; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 7px; }
+    button {
+      border: 1px solid #b8ccd6;
+      border-radius: 9px;
+      padding: 7px 11px;
+      color: var(--blue-dark);
+      background: white;
+      font: inherit;
+      font-size: .83rem;
+      font-weight: 750;
+      cursor: pointer;
+    }
+    button:hover { background: var(--blue-light); }
+
+    .page { padding: 10px 20px 65px; }
+    .intro {
+      margin-bottom: 28px;
+      padding: 21px 23px;
+      border-left: 6px solid #23a9e4;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .intro p { margin: 0; }
+    .intro p + p { margin-top: 11px; }
+    .intro strong { color: var(--blue-dark); }
+
+    section { margin-top: 30px; scroll-margin-top: 76px; }
+	#hasselt {
+  margin-top: 0;
+}
+    h2 {
+      margin: 0 0 8px;
+      color: var(--blue-dark);
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+    }
+    h3 { margin: 0 0 7px; color: var(--blue-dark); line-height: 1.25; }
+    p { margin: 7px 0 12px; }
+    ul, ol { margin: 8px 0 13px; padding-left: 1.35em; }
+    li + li { margin-top: 5px; }
+    .section-intro { max-width: 900px; margin: 0 0 16px; color: var(--muted); }
+    .small { color: var(--muted); font-size: .86rem; }
+
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .grid { display: grid; gap: 14px; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .contact-label {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    address { font-style: normal; }
+    address a { overflow-wrap: anywhere; }
+
+    .start-card {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      gap: 14px;
+      align-items: start;
+      margin-bottom: 14px;
+      border: 2px solid #86cfe8;
+      background: linear-gradient(180deg, #fff, var(--blue-light));
+    }
+    .start-icon, .step-number {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      color: white;
+      background: var(--blue);
+      font-weight: 850;
+    }
+
+    details {
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: white;
+      overflow: clip;
+    }
+    details + details { margin-top: 9px; }
+    summary {
+      padding: 14px 17px;
+      cursor: pointer;
+      color: var(--blue-dark);
+      font-weight: 800;
+      list-style-position: inside;
+    }
+    details[open] summary {
+      border-bottom: 1px solid var(--line);
+      background: #f6fbfd;
+    }
+    .details-body { padding: 14px 18px 17px; }
+    .answer {
+      margin: 12px 0;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--green-light);
+      color: #104e3b;
+    }
+    .question {
+      margin: 12px 0 0;
+      padding: 12px 14px;
+      border-left: 4px solid #23a9e4;
+      border-radius: 0 10px 10px 0;
+      background: var(--blue-light);
+    }
+    .warning {
+      margin: 15px 0;
+      padding: 14px 16px;
+      border-left: 5px solid #e09a25;
+      border-radius: 0 12px 12px 0;
+      background: var(--orange-light);
+    }
+    .warning.red { border-color: var(--red); background: var(--red-light); }
+    .source {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed #b8cbd4;
+      color: #46545f;
+      font-size: .84rem;
+    }
+    .source strong { color: var(--blue-dark); }
+
+    .source a[href^="#bron-"] {
+      font-weight: 700;
+    }
+    .source-item[id^="bron-"] {
+      scroll-margin-top: 76px;
+    }
+
+    .table-wrap {
+      margin: 10px 0;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; background: white; font-size: .88rem; }
+    th, td {
+      padding: 10px 11px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+    th { color: var(--blue-dark); background: #edf7fb; }
+    tr:last-child td { border-bottom: 0; }
+    .money { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    .partners { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+    .partner {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-top: 5px solid #23a9e4;
+      border-radius: 13px;
+      background: white;
+    }
+    .partner h3 { margin-bottom: 6px; }
+    .partner p:last-child { margin-bottom: 0; }
+
+    .steps { display: grid; gap: 13px; }
+    .step {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 14px;
+      padding: 19px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .step p:last-child { margin-bottom: 0; }
+    .do-this {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      color: #10513d;
+      background: var(--green-light);
+      font-weight: 750;
+    }
+
+    .questions {
+      margin: 0;
+      padding-left: 1.5em;
+    }
+    .questions li { padding: 7px 5px; }
+    .questions li + li { border-top: 1px solid #e5ecef; }
+
+    .source-list { display: grid; gap: 10px; }
+    .source-item {
+      padding: 14px 16px;
+      border-left: 4px solid #a4c5d3;
+      border-radius: 0 11px 11px 0;
+      background: white;
+    }
+    .source-item strong { display: block; color: var(--blue-dark); }
+    .source-item a { overflow-wrap: anywhere; }
+
+    .pdf-link {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 8px 12px;
+      border: 1px solid #86cfe8;
+      border-radius: 9px;
+      background: var(--blue-light);
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .pdf-link:hover, .pdf-link:focus { background: #d7f0fa; }
+footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .83rem;
+    }
+
+    @media (max-width: 760px) {
+      body { font-size: 17px; }
+      .grid-2, .partners { grid-template-columns: 1fr; }
+      .toolbar strong { display: none; }
+      .toolbar-inner { justify-content: center; }
+    }
+    @media (max-width: 520px) {
+      .hero { padding: 5px 15px 5px; }
+      .page { padding-inline: 13px; }
+      .intro, .card { padding: 17px; }
+      .step { grid-template-columns: 42px 1fr; padding: 16px; }
+      .step-number { width: 38px; height: 38px; }
+      button { padding: 7px 9px; font-size: .78rem; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      body { color: black; background: white; font-size: 10.5pt; }
+      .hero { padding: 18px 0; color: black; background: none; border-bottom: 3px solid var(--blue); }
+      .hero-inner, .page { max-width: none; }
+      .pill { color: black; border-color: #777; background: white; }
+      .toolbar { display: none; }
+      .page { padding: 14px 0 0; }
+      .card, .step, .partner, details { box-shadow: none; break-inside: avoid; }
+      details > .details-body { display: block !important; }
+      summary { list-style: none; }
+      a { color: black; text-decoration: none; }
+      a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
+    }
+  
+    /* Zwevende terugknop */
+    .floating-back {
+      position: fixed !important;
+      right: 18px !important;
+      bottom: 18px !important;
+      z-index: 99999 !important;
+      display: inline-flex !important;
+      align-items: center;
+      justify-content: center;
+      min-width: 108px;
+      padding: 11px 17px;
+      border: 0;
+      border-radius: 999px;
+      color: #ffffff !important;
+      background: #087da9 !important;
+      box-shadow: 0 6px 20px rgba(0,0,0,.28);
+      font: inherit;
+      font-size: .88rem;
+      font-weight: 800;
+      cursor: pointer;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+
+    .floating-back:hover,
+    .floating-back:focus {
+      background: #07516d !important;
+      color: #ffffff !important;
+    }
+
+    @media (max-width: 520px) {
+      .floating-back {
+        right: 12px !important;
+        bottom: 12px !important;
+        min-width: 94px;
+        padding: 10px 14px;
+        font-size: .82rem;
+      }
+    }
+
+    @media print {
+      .floating-back {
+        display: none !important;
+      }
+    }
+
+  
+/* Aanvulling v1.1, 12-12-2026 */
+ .dossier-nav {display:flex;flex-wrap:wrap;gap:8px 18px;padding:14px 0;}
+ .dossier-nav a {font-weight:700;}
+ .update-note {padding:12px 15px;border-left:4px solid #147656;background:#eaf7f1;border-radius:4px;margin:12px 0;}
+ .status-note {padding:12px 15px;border-left:4px solid #9a5a00;background:#fff5df;margin:12px 0;}
+ .hero .version {font-size:1rem;margin:14px auto;max-width:900px;}
+ .register article {margin:12px 0;} .register dl {margin:8px 0;}
+ .register dt {font-weight:700;color:#07516d;} .register dd {margin:0 0 8px;}
+ p,li,td {overflow-wrap:break-word;} .source-item {overflow-wrap:anywhere;}
+ @media(max-width:520px){.hero h1{font-size:1.9rem}.dossier-nav{gap:10px 15px}th,td{padding:9px}}
+
+caption{text-align:left;font-weight:700;padding:12px 0}.table-wrap:focus-visible{outline:3px solid #07516d}th[scope="row"]{text-align:left} .card p:first-child{margin-top:0}
+.kerncijfers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}
+.kerncijfers .getal{display:block;color:#07516d;font-size:2rem;font-weight:800;line-height:1.2;margin-bottom:10px}
+.kerncijfers h2{font-size:1.15rem;margin:0 0 8px}
+.kerncijfers p{margin:0}.kernboodschap{border-left:6px solid #147656}
+.print-button{font:inherit;padding:9px 16px;cursor:pointer;background:#07516d;color:white;border:0;border-radius:8px}
+.kernbronnen{font-size:.92rem}.kernbronnen li{margin:7px 0}
+@media(max-width:700px){.kerncijfers{grid-template-columns:1fr}.kerncijfers .getal{font-size:1.8rem}}
+@media print{@page{size:A4;margin:13mm}body{font-size:10.5pt;line-height:1.35}.hero{padding:0 0 8px;background:white!important;color:#17212b!important}.hero h1{font-size:23pt}.hero .hero-text,.hero .version{font-size:10pt;margin:6px auto}.hero .eyebrow{font-size:9pt}.page{padding:0}.dossier-nav,.print-button{display:none!important}.kerncijfers{gap:9px;margin:12px 0}.card{padding:10px!important}.kerncijfers .getal{font-size:20pt}.kerncijfers h2{font-size:11pt}section{margin-top:13px}h2{font-size:14pt;margin:0 0 6px}p{margin:6px 0}li{margin:3px 0}.kernbronnen{font-size:8.5pt}a{color:inherit}section{break-inside:avoid}.kernbronnen li{margin:3px 0}}
+</style></head><body>
+<header class="hero"><div class="hero-inner"><p class="eyebrow">Samenwerking rond diabetes · Hasselt en omgeving</p>
+<h1>Waarom samenwerken rond diabetes?</h1><p class="hero-text">De lokale behoefte en de voorgestelde bijdrage van onze diabeteswerking, kort bij elkaar.</p>
+<p class="version"><strong>Kort overzicht · versie 1.8 · 18 december 2026</strong><br>Diabetescijfers: meetjaar 2024 · bronnen gecontroleerd op 18 december 2026</p></div></header>
+<main class="page">
+<nav class="dossier-nav" aria-label="Pagina’s"><a href="index.html">← Hoofdoverzicht samenwerking</a><a href="lokale-cijfers-en-zorgcontext.html">Uitgebreide cijfers en zorgcontext →</a></nav>
+<button type="button" class="print-button" onclick="window.print()">Afdrukken / opslaan als PDF</button>
+
+<div class="kerncijfers" aria-label="Drie kernbevindingen">
+<article class="card"><span class="getal">81 van de 1.000</span><h2>Hasselt in 2024</h2><p>8,1% volgens de IMA-diabetesindicator. Het gaat om mensen die via een Belgisch ziekenfonds recht hebben op terugbetaling van hun zorgkosten. Hasselt omvat hier ook Kortessem. <a href="#bron-cijfers" aria-label="Bron bij Hasseltse diabetescijfers">[1]</a></p></article>
+<article class="card"><span class="getal">48 → 81</span><h2>2014 tegenover 2024</h2><p>Voor hetzelfde Hasseltse gebied: van 4,8% naar 8,1%. Dat zijn 33 meer op elke 1.000 mensen uit deze groep. Opsporing, behandeling en registratie kunnen de stijging mee beïnvloeden. <a href="#bron-cijfers" aria-label="Bron bij de evolutie">[1]</a></p></article>
+<article class="card"><span class="getal">Meer dan 6 op 10</span><h2>Doorverwijzen is geregeld moeilijk</h2><p>Dat melden respondenten in de ELZ-netwerkbevraging. Dit is een signaal uit zorg en welzijn, geen percentage van alle inwoners of uitsluitend van mensen met diabetes. <a href="#bron-drempels" aria-label="Bron bij de netwerkbevraging">[2]</a></p></article>
+</div>
+
+<section id="behoefte"><h2>Waarom vraagt dit om lokale samenwerking?</h2>
+<p>Diabetes raakt een aanzienlijke groep. In de vijf gemeenten van ELZ Herkenrode ligt het geregistreerde aandeel in 2024 tussen <strong>7,5% en 8,5%</strong>. Ter vergelijking: Limburg 8,4% en België 8,2%. De opdracht is dus breed aanwezig in de regio. <a href="#bron-cijfers">[1]</a></p>
+<p>De ELZ-analyse noemt tegelijk <strong>financiële, digitale, taal- en mobiliteitsdrempels</strong> en een gebrek aan begrijpelijke informatie. Bij doorverwijzing spelen ook onduidelijke aanspreekpunten en onvoldoende overzicht van het aanbod. Dat onderbouwt de behoefte aan toegankelijke uitleg en betere verbinding met bestaande ondersteuning. <a href="#bron-drempels">[2]</a></p></section>
+
+<section id="bijdrage"><h2>Wat willen wij als diabeteswerking bijdragen?</h2>
+<ul><li><strong>Informatie begrijpelijk maken:</strong> kleine informatiemomenten, eenvoudige uitleg en papieren informatie naast het digitale aanbod.</li>
+<li><strong>Mensen met elkaar verbinden:</strong> toegankelijke ontmoeting en uitwisseling, met aandacht voor prijs, vervoer en mensen die moeilijk aansluiten.</li>
+<li><strong>Helpen de juiste ondersteuning te vinden:</strong> samen met stad en eerstelijnspartners duidelijke aanspreekpunten en afspraken over doorverwijzing bekendmaken.</li></ul>
+<p>Deze voorgestelde inzet past bij het ELZ-beleidsplan 2027–2032, dat begrijpelijke en bekende zorg en ondersteuning wil versterken. Medische beoordeling en behandeling blijven bij bevoegde zorgverleners. <a href="#bron-beleid">[3]</a></p></section>
+
+<section id="voorstel" class="card kernboodschap"><h2>Ons voorstel voor samenwerking</h2>
+<p><strong>Maak onze diabeteswerking een partner in het gesprek over lokale diabetesondersteuning.</strong> Kies samen met Stad Hasselt en ELZ Herkenrode één concrete behoefte en werk een kleine, bereikbare activiteit uit. Spreek vooraf af wie wat doet en beoordeel nadien het bereik en de bruikbaarheid.</p>
+<p>De cijfers en lokale drempels geven een onderbouwde reden om die samenwerking te verkennen. De precieze meerwaarde van onze bijdrage moet blijken uit de lokale behoefte, de beschikbare vrijwilligers en de gezamenlijke praktijk.</p></section>
+
+<section id="leeswijzer"><h2>De cijfers zorgvuldig lezen</h2><p>IMA gebruikt medicatie- en zorgregistraties voor verschillende diabetestypes; zwangerschapsdiabetes wordt uitgesloten. Dit is geen volledige telling van iedereen met diabetes. De percentages zijn niet voor leeftijd gecorrigeerd. De stijging is geen telling van nieuwe ziektegevallen. <a href="#bron-cijfers">[1]</a></p></section>
+
+<section id="bronnen" class="kernbronnen"><h2>Bronnen en onderbouwing</h2><ol>
+<li id="bron-cijfers"><strong>IMA Atlas, stat_002_001.</strong> IMA noemt deze groep “rechthebbenden van de Belgische ziekteverzekering”. Exports gecontroleerd op 18-12-2026; huidige gemeentegrenzen voor 2014–2024. <a href="index.html#controle-S24">Cijfercontrole</a> · <a href="https://metadata.ima-aim.be/nl/app/Atlas/stat_002_001_At">definitie</a> · <a href="lokale-cijfers-en-zorgcontext.html#cijfers">vijf gemeentecijfers</a>.</li>
+<li id="bron-drempels"><strong>ELZ-omgevingsanalyse, PDF p.5–6.</strong> Netwerkbevraging juli 2025–januari 2026; 194 deelnemers in totaal. De analyse vermeldt voor doorverwijzen “meer dan zes op tien respondenten”; de omvang van die specifieke antwoordgroep is daar niet vermeld. Relevante passages opnieuw gelezen op 18-12-2026. <a href="documenten/omgevingsanalyse-elz-herkenrode-2026.pdf#page=5">Open de bron</a>.</li>
+<li id="bron-beleid"><strong>ELZ-beleidsplan 2027–2032, PDF p.23.</strong> Doelen rond begrijpelijke zorg, bekendmaking en verwijshulpen; passage opnieuw gelezen op 18-12-2026. <a href="documenten/beleidsplan-elz-herkenrode-2027-2032.pdf#page=23">Open de bron</a> · <a href="https://www.eerstelijnszone.be/over-elz-herkenrode-0">ELZ Herkenrode</a>.</li></ol>
+<p>Nieuw 18-12-2026 · bestaande bevindingen samengebracht. De bijdrage en activiteit hierboven zijn voorstellen; uitvoering en samenwerking zijn nog te bespreken.</p></section>
+</main></body></html>

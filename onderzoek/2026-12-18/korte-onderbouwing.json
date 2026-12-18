@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-18",
+  "version": "1.8",
+  "page": "waarom-samenwerken.html",
+  "numbers_source": "actualisering-na-publicatie.json",
+  "ima_values": {
+    "hasselt_2014_per1000": 48,
+    "hasselt_2024_per1000": 81,
+    "difference_per1000": 33,
+    "elz_municipality_range_2024_percent": [
+      7.5,
+      8.5
+    ],
+    "limburg_2024_percent": 8.4,
+    "belgium_2024_percent": 8.2
+  },
+  "local_documents_rechecked": [
+    {
+      "file": "documenten/omgevingsanalyse-elz-herkenrode-2026.pdf",
+      "pages": [
+        5,
+        6
+      ],
+      "sha256": "2c90a285a54c1b40047f2d92e1997e56e63967717f617e48ea6ef3f10f8a1bac",
+      "finding": "Netwerkbevraging juli2025–jan2026; totaal194 deelnemers; meer6op10 respondenten ervaren geregeld moeilijkheden bij doorverwijzen; specifieke itemnoemer niet vermeld. Financiële,digitale,taal,mobiliteitsdrempels en begrijpelijke informatie."
+    },
+    {
+      "file": "documenten/beleidsplan-elz-herkenrode-2027-2032.pdf",
+      "pages": [
+        23
+      ],
+      "sha256": "770b38ae1c8b86eaaad255fce23b0c8b1a0f1342a18a2fb9a3b028318338ea54",
+      "finding": "SD1 en OD1.1–1.5: begrijpelijkheid,bekendmaking,verwijshulpen"
+    }
+  ],
+  "web_rechecked": [
+    "https://www.eerstelijnszone.be/over-elz-herkenrode-0",
+    "https://metadata.ima-aim.be/nl/app/Atlas/stat_002_001_At"
+  ],
+  "interpretation": "Cijfers ondersteunen lokale behoefte; voorgestelde rol geen bewezen effect, onmisbaarheid of toezegging",
+  "contacts_made": false
+}

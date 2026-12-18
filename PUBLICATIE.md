@@ -32,3 +32,12 @@ De centrale HTML is een algemeen werkdocument met de oorspronkelijke zeven hoofd
 - Diabetescijfers: meetjaar 2024; IMA-exports gecontroleerd op 18-12-2026. Eerdere broncontroles bij hun eigen datum behouden. Aanvullende zorgindicatoren blijven te onderzoeken.
 - Lokale controle: 96 interne en lokale koppelingen geldig, unieke ankers, vijf gemeentewaarden en Hasseltse begin-/eindwaarde gecontroleerd; Chrome-desktop en gsmweergave (400 px) visueel bekeken.
 - Publicatie via de bestaande Pages-bron main / hoofdmap. Publicatiebewijs wordt lokaal onder onderzoek/publicatiecontrole bewaard.
+
+## Aanpassing versie 1.8 — 18 december 2026
+
+- Nieuw kort overzicht `waarom-samenwerken.html`, bereikbaar vanuit hoofd- en contextpagina; kerncijfers, lokale drempels, voorgestelde bijdrage en samenwerkingsvoorstel samengebracht.
+- IMA-cijfers uit de eerdere controle hergebruikt; ELZ-omgevingsanalyse PDF p.5–6 en beleidsplan p.23 opnieuw gelezen op 18-12-2026.
+- Controle: 115 interne en lokale koppelingen geldig, unieke ankers, kerncijfers gecontroleerd. Chrome-desktop en 400 px gsmweergave bekeken. Afdrukvoorbeeld gecontroleerd: twee pagina’s, met de kernboodschap op de eerste en verdere duiding/bronnen op de tweede bij de geteste standaardinstellingen. Geen papierafdruk of PDF-bestand aangemaakt.
+- Publicatie via de bestaande Pages-bron. Definitief online controlebewijs lokaal onder `onderzoek/publicatiecontrole/2026-12-18-kernoverzicht/`.
+- Aanvullend verzoek: korte weergave herkenbaar beschikbaar maken voor gebruikers van de totale applicatie. Prominent startblok vóór de updates toegevoegd; publicatiecontrole volgt na upload.
+- Publicatiebevestiging ontvangen: gebruiker vraagt de voorbereide samenvatting en startknop nu op GitHub aan te passen.

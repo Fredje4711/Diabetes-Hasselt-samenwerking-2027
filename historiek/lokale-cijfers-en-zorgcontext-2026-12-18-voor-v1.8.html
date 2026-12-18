@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Lokale diabetesgegevens, zorgcontext en gesprekspunten voor mogelijke samenwerking in Hasselt en ELZ Herkenrode."><title>Lokale cijfers en zorgcontext — Samenwerking Hasselt</title><style>
+    :root {
+      --blue: #087da9;
+      --blue-dark: #07516d;
+      --blue-light: #eaf7fc;
+      --green: #147656;
+      --green-light: #eaf7f1;
+      --orange: #9a5a00;
+      --orange-light: #fff5df;
+      --red: #9b3838;
+      --red-light: #fff0ef;
+      --text: #17212b;
+      --muted: #53616d;
+      --line: #d5e1e7;
+      --page: #f3f7f9;
+      --white: #fff;
+      --radius: 16px;
+      --shadow: 0 10px 26px rgba(16, 65, 87, .08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--page);
+      font-family: Aptos, "Segoe UI", Arial, sans-serif;
+      font-size: 18px;
+      line-height: 1.58;
+    }
+    a { color: #056b98; text-underline-offset: 3px; }
+    a:hover, a:focus { color: #033f5b; }
+    a:focus-visible, button:focus-visible, summary:focus-visible {
+      outline: 4px solid rgba(35, 169, 228, .30);
+      outline-offset: 3px;
+    }
+
+    .hero {
+      padding:5px 20px 5px;
+      color: white;
+      background:
+        radial-gradient(circle at 88% 20%, rgba(255,255,255,.18), transparent 24rem),
+        linear-gradient(135deg, #07516d 0%, #087da9 58%, #23a9e4 100%);
+    }
+    .hero-inner, .page, .toolbar-inner { max-width: 1080px; margin: 0 auto; }
+	.hero-inner {
+  text-align: center;
+}
+
+.hero-inner h1,
+.hero-inner .hero-text {
+  margin-left: auto;
+  margin-right: auto;
+}
+    .eyebrow {
+      margin: 0 0 7px;
+      font-size: .84rem;
+      font-weight: 800;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 900px;
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.15rem);
+      line-height: 1.08;
+      letter-spacing: -.035em;
+    }
+    .hero-text { max-width: 840px; margin: 15px 0 0; font-size: 1.08rem; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .pill {
+      padding: 6px 11px;
+      border: 1px solid rgba(255,255,255,.38);
+      border-radius: 999px;
+      background: rgba(255,255,255,.12);
+      font-size: .86rem;
+      font-weight: 750;
+    }
+
+    .toolbar {
+      position: sticky;
+      z-index: 20;
+      top: 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255,255,255,.96);
+      backdrop-filter: blur(9px);
+    }
+    .toolbar-inner {
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .toolbar strong { color: var(--blue-dark); font-size: .91rem; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 7px; }
+    button {
+      border: 1px solid #b8ccd6;
+      border-radius: 9px;
+      padding: 7px 11px;
+      color: var(--blue-dark);
+      background: white;
+      font: inherit;
+      font-size: .83rem;
+      font-weight: 750;
+      cursor: pointer;
+    }
+    button:hover { background: var(--blue-light); }
+
+    .page { padding: 10px 20px 65px; }
+    .intro {
+      margin-bottom: 28px;
+      padding: 21px 23px;
+      border-left: 6px solid #23a9e4;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .intro p { margin: 0; }
+    .intro p + p { margin-top: 11px; }
+    .intro strong { color: var(--blue-dark); }
+
+    section { margin-top: 30px; scroll-margin-top: 76px; }
+	#hasselt {
+  margin-top: 0;
+}
+    h2 {
+      margin: 0 0 8px;
+      color: var(--blue-dark);
+      font-size: clamp(1.45rem, 3vw, 2rem);
+      line-height: 1.2;
+      letter-spacing: -.02em;
+    }
+    h3 { margin: 0 0 7px; color: var(--blue-dark); line-height: 1.25; }
+    p { margin: 7px 0 12px; }
+    ul, ol { margin: 8px 0 13px; padding-left: 1.35em; }
+    li + li { margin-top: 5px; }
+    .section-intro { max-width: 900px; margin: 0 0 16px; color: var(--muted); }
+    .small { color: var(--muted); font-size: .86rem; }
+
+    .card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .grid { display: grid; gap: 14px; }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .contact-label {
+      margin: 0 0 4px;
+      color: var(--muted);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    address { font-style: normal; }
+    address a { overflow-wrap: anywhere; }
+
+    .start-card {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      gap: 14px;
+      align-items: start;
+      margin-bottom: 14px;
+      border: 2px solid #86cfe8;
+      background: linear-gradient(180deg, #fff, var(--blue-light));
+    }
+    .start-icon, .step-number {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      color: white;
+      background: var(--blue);
+      font-weight: 850;
+    }
+
+    details {
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: white;
+      overflow: clip;
+    }
+    details + details { margin-top: 9px; }
+    summary {
+      padding: 14px 17px;
+      cursor: pointer;
+      color: var(--blue-dark);
+      font-weight: 800;
+      list-style-position: inside;
+    }
+    details[open] summary {
+      border-bottom: 1px solid var(--line);
+      background: #f6fbfd;
+    }
+    .details-body { padding: 14px 18px 17px; }
+    .answer {
+      margin: 12px 0;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--green-light);
+      color: #104e3b;
+    }
+    .question {
+      margin: 12px 0 0;
+      padding: 12px 14px;
+      border-left: 4px solid #23a9e4;
+      border-radius: 0 10px 10px 0;
+      background: var(--blue-light);
+    }
+    .warning {
+      margin: 15px 0;
+      padding: 14px 16px;
+      border-left: 5px solid #e09a25;
+      border-radius: 0 12px 12px 0;
+      background: var(--orange-light);
+    }
+    .warning.red { border-color: var(--red); background: var(--red-light); }
+    .source {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed #b8cbd4;
+      color: #46545f;
+      font-size: .84rem;
+    }
+    .source strong { color: var(--blue-dark); }
+
+    .source a[href^="#bron-"] {
+      font-weight: 700;
+    }
+    .source-item[id^="bron-"] {
+      scroll-margin-top: 76px;
+    }
+
+    .table-wrap {
+      margin: 10px 0;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; background: white; font-size: .88rem; }
+    th, td {
+      padding: 10px 11px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+    th { color: var(--blue-dark); background: #edf7fb; }
+    tr:last-child td { border-bottom: 0; }
+    .money { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    .partners { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+    .partner {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-top: 5px solid #23a9e4;
+      border-radius: 13px;
+      background: white;
+    }
+    .partner h3 { margin-bottom: 6px; }
+    .partner p:last-child { margin-bottom: 0; }
+
+    .steps { display: grid; gap: 13px; }
+    .step {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 14px;
+      padding: 19px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .step p:last-child { margin-bottom: 0; }
+    .do-this {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 9px;
+      color: #10513d;
+      background: var(--green-light);
+      font-weight: 750;
+    }
+
+    .questions {
+      margin: 0;
+      padding-left: 1.5em;
+    }
+    .questions li { padding: 7px 5px; }
+    .questions li + li { border-top: 1px solid #e5ecef; }
+
+    .source-list { display: grid; gap: 10px; }
+    .source-item {
+      padding: 14px 16px;
+      border-left: 4px solid #a4c5d3;
+      border-radius: 0 11px 11px 0;
+      background: white;
+    }
+    .source-item strong { display: block; color: var(--blue-dark); }
+    .source-item a { overflow-wrap: anywhere; }
+
+    .pdf-link {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 8px 12px;
+      border: 1px solid #86cfe8;
+      border-radius: 9px;
+      background: var(--blue-light);
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .pdf-link:hover, .pdf-link:focus { background: #d7f0fa; }
+footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: .83rem;
+    }
+
+    @media (max-width: 760px) {
+      body { font-size: 17px; }
+      .grid-2, .partners { grid-template-columns: 1fr; }
+      .toolbar strong { display: none; }
+      .toolbar-inner { justify-content: center; }
+    }
+    @media (max-width: 520px) {
+      .hero { padding: 5px 15px 5px; }
+      .page { padding-inline: 13px; }
+      .intro, .card { padding: 17px; }
+      .step { grid-template-columns: 42px 1fr; padding: 16px; }
+      .step-number { width: 38px; height: 38px; }
+      button { padding: 7px 9px; font-size: .78rem; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm; }
+      body { color: black; background: white; font-size: 10.5pt; }
+      .hero { padding: 18px 0; color: black; background: none; border-bottom: 3px solid var(--blue); }
+      .hero-inner, .page { max-width: none; }
+      .pill { color: black; border-color: #777; background: white; }
+      .toolbar { display: none; }
+      .page { padding: 14px 0 0; }
+      .card, .step, .partner, details { box-shadow: none; break-inside: avoid; }
+      details > .details-body { display: block !important; }
+      summary { list-style: none; }
+      a { color: black; text-decoration: none; }
+      a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; overflow-wrap: anywhere; }
+    }
+  
+    /* Zwevende terugknop */
+    .floating-back {
+      position: fixed !important;
+      right: 18px !important;
+      bottom: 18px !important;
+      z-index: 99999 !important;
+      display: inline-flex !important;
+      align-items: center;
+      justify-content: center;
+      min-width: 108px;
+      padding: 11px 17px;
+      border: 0;
+      border-radius: 999px;
+      color: #ffffff !important;
+      background: #087da9 !important;
+      box-shadow: 0 6px 20px rgba(0,0,0,.28);
+      font: inherit;
+      font-size: .88rem;
+      font-weight: 800;
+      cursor: pointer;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+
+    .floating-back:hover,
+    .floating-back:focus {
+      background: #07516d !important;
+      color: #ffffff !important;
+    }
+
+    @media (max-width: 520px) {
+      .floating-back {
+        right: 12px !important;
+        bottom: 12px !important;
+        min-width: 94px;
+        padding: 10px 14px;
+        font-size: .82rem;
+      }
+    }
+
+    @media print {
+      .floating-back {
+        display: none !important;
+      }
+    }
+
+  
+/* Aanvulling v1.1, 12-12-2026 */
+ .dossier-nav {display:flex;flex-wrap:wrap;gap:8px 18px;padding:14px 0;}
+ .dossier-nav a {font-weight:700;}
+ .update-note {padding:12px 15px;border-left:4px solid #147656;background:#eaf7f1;border-radius:4px;margin:12px 0;}
+ .status-note {padding:12px 15px;border-left:4px solid #9a5a00;background:#fff5df;margin:12px 0;}
+ .hero .version {font-size:1rem;margin:14px auto;max-width:900px;}
+ .register article {margin:12px 0;} .register dl {margin:8px 0;}
+ .register dt {font-weight:700;color:#07516d;} .register dd {margin:0 0 8px;}
+ p,li,td {overflow-wrap:break-word;} .source-item {overflow-wrap:anywhere;}
+ @media(max-width:520px){.hero h1{font-size:1.9rem}.dossier-nav{gap:10px 15px}th,td{padding:9px}}
+
+caption{text-align:left;font-weight:700;padding:12px 0}.table-wrap:focus-visible{outline:3px solid #07516d}th[scope="row"]{text-align:left} .card p:first-child{margin-top:0}</style></head><body>
+<header class="hero"><div class="hero-inner">
+<p class="eyebrow">Samenwerking rond diabetes · Hasselt en omgeving</p>
+<h1>Lokale cijfers en zorgcontext</h1>
+<p class="hero-text">Wat vertellen de cijfers, welke vragen roepen ze op en hoe kunnen ze helpen bij gesprekken over samenwerking?</p>
+<p class="version"><strong>Nieuw onderdeel · versie 1.7 · 18 december 2026</strong><br>Diabetesgegevens: meetjaar 2024 · cijfercontrole: 18 december 2026</p>
+</div></header>
+<main class="page">
+<nav class="dossier-nav" aria-label="Pagina’s"><a href="index.html">← Hoofdoverzicht samenwerking</a><a href="https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/diabetes-in-cijfers/">Open Diabetes in cijfers →</a></nav>
+<div class="card"><p><strong>Vertrekpunt:</strong> begrijpelijke diabetesinformatie, de weg naar passende ondersteuning en bereikbare activiteiten zijn mogelijke bijdragen aan de lokale zorg. Deze pagina helpt de behoefte en haalbaarheid bespreken. De voorstellen hieronder zijn nog geen afspraken of toezeggingen.</p>
+<nav class="dossier-nav" aria-label="Op deze pagina"><a href="#cijfers">1. Lokale cijfers</a><a href="#betekenis">2. Betekenis</a><a href="#zorgcontext">3. Aanvullende gegevens</a><a href="#samenwerking">4. Mogelijke bijdragen</a><a href="#voorbereiding">5. Volgende stappen</a><a href="#bronnen">6. Bronnen</a></nav></div>
+
+<section id="cijfers"><h2>1. Diabetes in Hasselt en de ELZ-gemeenten</h2>
+<p>ELZ betekent eerstelijnszone: een netwerk van lokale zorg- en welzijnspartners. <strong>ELZ Herkenrode omvat Alken, Diepenbeek, Hasselt, Herk-de-Stad en Zonhoven.</strong> Hieronder staan de vijf gemeenten afzonderlijk, volgens de huidige gemeente-indeling.</p>
+<div class="card"><h3>Hasselt: 8,1% in 2024</h3><p>Dat zijn <strong>81 van de 1.000 mensen die recht hebben op terugbetaling via de Belgische ziekteverzekering</strong>, volgens de IMA-indicator voor diabetes. Hasselt is hier inclusief Kortessem.</p><p>Voor hetzelfde gebied toont de gecontroleerde reeks <strong>4,8% in 2014 en 8,1% in 2024</strong>: van 48 naar 81 van de 1.000. Dat zijn 33 meer per 1.000. Dit betekent niet dat al deze extra registraties nieuwe ziektegevallen zijn.</p></div>
+<div class="table-wrap" role="region" aria-label="Diabetesgegevens 2024 per gemeente" tabindex="0"><table><caption>Meetjaar 2024 · IMA · huidige gemeentegrenzen</caption><thead><tr><th scope="col">Gemeente</th><th scope="col">Aandeel</th><th scope="col">Op 1.000 verzekerde mensen</th></tr></thead><tbody><tr><th scope="row">Alken</th><td>8,1%</td><td>81 van de 1.000</td></tr>
+<tr><th scope="row">Diepenbeek</th><td>8,5%</td><td>85 van de 1.000</td></tr>
+<tr><th scope="row">Hasselt (inclusief Kortessem)</th><td>8,1%</td><td>81 van de 1.000</td></tr>
+<tr><th scope="row">Herk-de-Stad</th><td>7,7%</td><td>77 van de 1.000</td></tr>
+<tr><th scope="row">Zonhoven</th><td>7,5%</td><td>75 van de 1.000</td></tr>
+</tbody></table></div>
+<p><strong>Ter vergelijking:</strong> Limburg 8,4% (84 van de 1.000) en België 8,2% (82 van de 1.000), eveneens in 2024. Dit zijn de officiële gebiedscijfers. De vijf gemeentecijfers worden hier niet gemiddeld tot één ELZ-cijfer.</p>
+<p class="source">Bron: gecontroleerde IMA-Atlas-exports, 18-12-2026 · <a href="#bron-ima">definitie en controle</a> · <a href="https://fredje4711.github.io/diabetes-in-beweging-midden-limburg/diabetes-in-cijfers/evolutie-limburg-gemeenten.html">bekijk de gemeentelijke evolutie 2014–2024</a>.</p></section>
+
+<section id="betekenis"><h2>2. Wat kunnen we hieruit leren?</h2>
+<div class="grid grid-2"><article class="card"><h3>Een duidelijke lokale aanleiding</h3><p>Diabeteszorg en begrijpelijke informatie zijn voor een aanzienlijke groep relevant. De cijfers ondersteunen een gesprek met Stad Hasselt, dienstencentra en eerstelijnspartners over bereik en ondersteuning.</p></article><article class="card"><h3>Eerst de behoefte toetsen</h3><p>De cijfers vertellen niet welke wijk het minst bereikt wordt of welke activiteit ontbreekt. Bespreek dat met lokale partners en mensen met diabetes voordat een aanbod wordt uitgewerkt.</p></article></div>
+<details><summary>Hoe moeten we deze cijfers lezen?</summary><div class="details-body"><ul>
+<li>IMA telt mensen op basis van terugbetaalde diabetesmedicatie en/of geregistreerde diabetesopvolging. Het is geen volledige telling van iedereen met diabetes.</li>
+<li>De indicator bundelt verschillende diabetestypes; hij meet geen afzonderlijke doelgroep voor preventie van type 2. Zwangerschapsdiabetes wordt uitgesloten.</li>
+<li>Een stijging kan ook samenhangen met opsporing, behandeling en registratie. Sommige bloedsuikerverlagende middelen worden ook voor hart- of nierziekten voorgeschreven.</li>
+<li>De percentages zijn niet gecorrigeerd voor leeftijd. Een oudere bevolking kan een deel van een verschil tussen gemeenten verklaren. Maak er geen ranglijst van goede en slechte zorg van.</li>
+<li>De cijfers zijn aandelen, geen absolute aantallen inwoners. Voor een aantalsraming is de bijbehorende verzekerde bevolking nodig.</li></ul></div></details>
+<p><strong>Gemeentegrenzen:</strong> de Hasseltse reeks gebruikt voor alle getoonde jaren dezelfde huidige indeling, inclusief Kortessem. Tel oude percentages niet op en neem er geen eenvoudig gemiddelde van. De afzonderlijke online kaarttoepassing is met deze aanvulling niet opnieuw gecontroleerd of aangepast.</p></section>
+
+<section id="zorgcontext"><h2>3. Welke aanvullende zorggegevens zijn nuttig?</h2>
+<p>De IMA-nieuwsbrief van december 2026 wijst op Lokale Kerncijfers per gemeente of eerstelijnszone. Ze vermeldt updates tot 2024 voor bevolking, huisartsenzorg en spoedgebruik. Ze kondigt geen nieuwe diabetesjaargang aan.</p>
+<p class="question"><strong>Nog te onderzoeken:</strong> voor de onderstaande onderwerpen zijn in dit onderdeel nog geen nieuwe lokale cijferwaarden opgenomen. Controleer eerst gebied, meetjaar, definitie en waarde. Algemene zorgcijfers beschrijven niet vanzelf de mensen met diabetes.</p>
+<div class="table-wrap" role="region" aria-label="Te onderzoeken zorggegevens" tabindex="0"><table><thead><tr><th scope="col">Onderwerp</th><th scope="col">Waarvoor kan het helpen?</th><th scope="col">Wat moet worden nagegaan?</th></tr></thead><tbody>
+<tr><th scope="row">Leeftijd en bevolking</th><td>De lokale doelgroep en verschillen tussen gebieden begrijpen.</td><td>Hoe groot zijn de leeftijdsgroepen, en zijn leeftijdsvergelijkingen beschikbaar?</td></tr>
+<tr><th scope="row">Huisartsencontacten</th><td>Bespreken hoe mensen hun weg naar de eerstelijnszorg vinden.</td><td>Wat meet een contact precies? Dit bewijst geen voldoende diabetesopvolging.</td></tr>
+<tr><th scope="row">Verhoogde tegemoetkoming</th><td>Aandacht voor betaalbare activiteiten en informatie.</td><td>Welk aandeel heeft recht op verhoogde terugbetaling? Dit is geen individuele armoedediagnose.</td></tr>
+<tr><th scope="row">Mondzorg en meerdere geneesmiddelen</th><td>Een breder gesprek over zorgbehoeften voorbereiden.</td><td>Welke leeftijdsgroep en welk gebruik worden gemeten? Zijn diabetesgegevens afzonderlijk beschikbaar?</td></tr>
+<tr><th scope="row">Spoedgebruik</th><td>Eventueel later de algemene zorgcontext aanvullen.</td><td>Algemene spoedcontacten zijn geen telling van diabetescomplicaties of vermijdbare opnames.</td></tr>
+</tbody></table></div>
+<p>Begin met leeftijd, huisartsencontacten en betaalbaarheid. Voeg alleen andere indicatoren toe als ze een concrete vraag helpen beantwoorden. De omgevingsanalyse van ELZ Herkenrode noemt financiële, digitale, taal- en mobiliteitsdrempels. Dat zijn signalen uit bevragingen, met een andere betekenis dan de geregistreerde zorgcijfers.</p></section>
+
+<section id="samenwerking"><h2>4. Drie mogelijke bijdragen om te bespreken</h2>
+<p>Het ELZ-beleidsplan 2027–2032 biedt aanknopingspunten rond begrijpelijke zorg, verbinding tussen professionals en geïntegreerde zorg. Hieronder staan voorstellen om samen op bruikbaarheid te toetsen.</p>
+<div class="card"><h3>Begrijpelijke informatie dichtbij</h3><p>Verken met een dienstencentrum of eerstelijnspartner een klein informatiemoment met eenvoudige uitleg en een papieren samenvatting. Gebruik de cijfers als inleiding en laat ruimte voor praktische vragen.</p><p><strong>Eerst vragen:</strong> wie wordt nu onvoldoende bereikt, welke uitleg bestaat al en welke taal of vorm helpt?</p></div>
+<div class="card" style="margin-top:16px"><h3>De weg naar bestaande ondersteuning</h3><p>Bespreek hoe mensen geholpen kunnen worden om bestaande verwijshulpen te begrijpen en de juiste dienst te vinden. Medische beoordeling en behandeling blijven bij bevoegde zorgverleners.</p><p><strong>Eerst vragen:</strong> welk aanbod is actueel, wie neemt een hulpvraag over en hoe wordt een warme doorverwijzing afgesproken?</p></div>
+<div class="card" style="margin-top:16px"><h3>Bereikbare ontmoeting en beweging</h3><p>Toets de behoefte aan een laagdrempelige ontmoetings- of beweegactiviteit. Bespreek prijs, vervoer, toegankelijkheid en passende begeleiding voordat een proef wordt voorgesteld.</p><p><strong>Eerst vragen:</strong> welk aanbod bestaat al en welke concrete drempel kan een kleine aanvulling verminderen?</p></div>
+<p>Deze voorstellen sluiten aan bij gespreksthema’s in het <a href="index.html#partners">partneroverzicht</a> en de <a href="index.html#vragen">bestaande vragenlijst</a>. Financiering, deelname en uitvoering zijn nog te bespreken.</p></section>
+
+<section id="voorbereiding"><h2>5. Een haalbare voorbereiding in 2027</h2><ol>
+<li><strong>Onderbouwing aanvullen:</strong> controleer de gekozen zorgindicatoren en leg per cijfer bron, meetjaar, gebied en betekenis vast.</li>
+<li><strong>Behoefte bespreken:</strong> leg lokale partners de vraag voor welke groepen onvoldoende bereikt worden en wat er al gebeurt.</li>
+<li><strong>Eén kleine proef uitwerken:</strong> bepaal samen doelgroep, praktische aanpak, taakgrenzen, kosten en een haalbaar moment. Start pas wanneer partners en voorwaarden duidelijk zijn.</li>
+<li><strong>Terugkijken en bijsturen:</strong> bespreek bereik, ervaren bruikbaarheid en aansluiting op ondersteuning voordat uitbreiding wordt overwogen.</li></ol>
+<div class="question"><strong>Vijf vragen voor een eerste gesprek</strong><ul><li>Wie bereiken we vandaag onvoldoende?</li><li>Welke ondersteuning bestaat al en waar zit een concrete leemte?</li><li>Welke kleine bijdrage kan daarbij helpen?</li><li>Wie kan helpen bij bereik, begeleiding en doorverwijzing?</li><li>Hoe bepalen we samen of de proef bruikbaar was?</li></ul></div>
+<p>Een korte proef kan iets leren over bereik en bruikbaarheid. Ze toont geen daling van het gemeentelijke diabetespercentage aan. Deze volgorde is een werkvoorstel, geen vastgelegde planning of bevestigde samenwerking.</p></section>
+
+<section id="bronnen"><h2>6. Bronnen en stand van de controle</h2>
+<div class="card" id="bron-ima"><h3>IMA-diabetesgegevens</h3><p>Indicator stat_002_001, eenheid per 1.000 rechthebbenden. Nieuwe Atlas-exports voor gemeenten volgens huidige indeling en voor provincies/België gecontroleerd op 18-12-2026. De vijf gemeentewaarden, de Hasseltse begin- en eindwaarde en beide vergelijkingscijfers zijn daarvan overgenomen.</p><p><a href="https://atlas.ima-aim.be/mosaic/nl-nl/ima-atlas/doelgroepenzorg/diabetes">IMA Atlas: diabetes</a> · <a href="https://metadata.ima-aim.be/nl/app/Atlas/stat_002_001_At">officiële definitie</a> · <a href="index.html#controle-S24">controlefiche S24</a>.</p></div>
+<ul><li><strong>Lokale Kerncijfers:</strong> aangeleverde nieuwsbrief december 2026 en <a href="https://www.eerstelijnszone.be/nieuws-van-onze-partners">toelichting over de IMA-rapporten</a>, gelezen 18-12-2026. De partnernieuwspagina dient als toelichting op de rapporten; lokale berichten daaruit worden hier niet als Hasselts aanbod voorgesteld. <a href="index.html#controle-S22">Controle S22</a>.</li>
+<li><strong>ELZ-gebied en beleid:</strong> <a href="https://www.eerstelijnszone.be/over-elz-herkenrode-0">officiële ELZ-pagina</a>, gecontroleerd 18-12-2026. <a href="documenten/beleidsplan-elz-herkenrode-2027-2032.pdf#page=22">Volledig beleidsplan 2027–2032, PDF p.22–23</a>; eerder inhoudelijk gecontroleerd op 12-12-2026. <a href="index.html#controle-S23">Controle S23</a>.</li>
+<li><strong>Lokale drempels:</strong> <a href="documenten/omgevingsanalyse-elz-herkenrode-2026.pdf#page=6">omgevingsanalyse 2026, PDF p.6</a>, relevante passages gecontroleerd 12-12-2026. Het volledige document is op 18-12-2026 niet opnieuw onderzocht.</li>
+<li><strong>Eerdere vergelijking Hasselt/Vlaanderen:</strong> blijft afzonderlijk bewaard in het <a href="index.html#update-cijfers">hoofdoverzicht</a>, met de eigen bron en controle van de Stadsscan.</li></ul>
+<p class="small">Toegevoegd 18-12-2026, versie 1.7. Diabetes in cijfers is dezelfde dag bijgewerkt en online gepubliceerd. Deze aparte pagina vertaalt de gecontroleerde cijfers naar mogelijke samenwerking. Aanvullende zorgindicatoren en gesprekstaken zijn nog open. Er is geen automatische bronbewaking.</p>
+<p><a href="index.html">← Terug naar het hoofdoverzicht samenwerking</a></p></section>
+</main></body></html>
